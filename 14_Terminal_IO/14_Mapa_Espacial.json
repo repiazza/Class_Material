@@ -1,6 +1,6 @@
 {
   "schema": "mapa_espacial_capitulo",
-  "versao": "0.1",
+  "versao": "0.2",
   "capitulo": "14_Terminal_IO",
   "fonte_semantica": "14_Catalogo_Semantico.docx",
   "sistema_coordenadas": "[x0,y0,x1,y1] normalizado entre 0 e 1, origem no canto superior esquerdo",
@@ -136,6 +136,50 @@
             0,
             1,
             1
+          ],
+          "confianca": "autoauditada_visualmente"
+        }
+      ]
+    },
+    {
+      "arquivo": "primitivas_terminal.png",
+      "tipo": "png",
+      "dimensoes_px": [
+        1536,
+        1024
+      ],
+      "sha256": "ebdc273007228282ae8dd45646bef3343afb883eeaae55fcb2a282d1881eadb6",
+      "regioes": [
+        {
+          "id": "elementos_basicos",
+          "descricao": "Linha horizontal e vertical, borda e preenchimento",
+          "bbox_normalizada": [
+            0.003,
+            0.139,
+            0.448,
+            0.516
+          ],
+          "confianca": "autoauditada_visualmente"
+        }
+      ]
+    },
+    {
+      "arquivo": "unicode_framing.png",
+      "tipo": "png",
+      "dimensoes_px": [
+        1536,
+        1024
+      ],
+      "sha256": "23325f95fb4154f93840efe4a7c3e73aec835b263ff732236ccfb060aad9a84b",
+      "regioes": [
+        {
+          "id": "tabela_box_drawing",
+          "descricao": "Tabela de segmentos, cantos, junções e pontos de código",
+          "bbox_normalizada": [
+            0.003,
+            0.137,
+            0.443,
+            0.535
           ],
           "confianca": "autoauditada_visualmente"
         }

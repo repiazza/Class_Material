@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0",
+  "video_id": "V14-004",
+  "tipo_entrega": "PREVIA_SEM_AUDIO",
+  "estado": "GERADO_OK",
+  "data_utc": "2026-11-29T16:59:50.283305+00:00",
+  "ferramentas": {
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers"
+  },
+  "fontes": {
+    "revisao_base": "b1dd09ff6add900e41bb4b4b6e234a817db0d3e5",
+    "dossie": {
+      "caminho": "editorial/dossies/14_Dossie_Editorial.docx",
+      "sha256": "95e5ab1fe45f2b562694654990b31394ccd67594bae423700f382f6d097a8dee"
+    },
+    "roteiro": {
+      "caminho": "editorial/roteiros/14-004_Roteiro_Individual.docx",
+      "sha256": "d5ebbe40fb00d3a46ed9b0f16364de9aa5774b5ed4b07a67601af546bed9f613"
+    },
+    "mapa": {
+      "caminho": "14_Terminal_IO/14_Mapa_Espacial.json",
+      "sha256": "2a6d433dca954408fdde1b5d4ffa2363f884023de0f8cb51dbefe3050cac864d"
+    },
+    "originais": [
+      {
+        "caminho": "14_Terminal_IO/interface_com_primitivas2.gif",
+        "sha256": "07fce054b72897ab02da4425130dcc212e36d5354266cdfea93d452962a4a77f"
+      },
+      {
+        "caminho": "14_Terminal_IO/primitivas_terminal.png",
+        "sha256": "ebdc273007228282ae8dd45646bef3343afb883eeaae55fcb2a282d1881eadb6"
+      },
+      {
+        "caminho": "14_Terminal_IO/unicode_framing.png",
+        "sha256": "23325f95fb4154f93840efe4a7c3e73aec835b263ff732236ccfb060aad9a84b"
+      }
+    ],
+    "plano": {
+      "caminho": "editorial/montagens/14-004_Montagem.json",
+      "bytes": 4894,
+      "sha256": "37e51aa8884be2fc6d4da717b8fb4d7bda5ef8bc3cf3b284db0ea6918ec65a97"
+    }
+  },
+  "perfil": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "codec": "h264",
+    "pixel_format": "yuv420p",
+    "duracao_s": 57,
+    "quadros": 1710,
+    "audio": "ausente por modalidade"
+  },
+  "segmentos": [
+    {
+      "id": "S01",
+      "cena_roteiro": "C01",
+      "fala_id": "F01",
+      "inicio_ms_estimado": 0,
+      "duracao_ms_estimada": 9000,
+      "arquivo": "interface_com_primitivas2.gif",
+      "regiao_id": "composicao_paineis",
+      "quadro_indice_base_zero": 3,
+      "modo": "quadro_estatico",
+      "funcao_visual": "O painel é feito de texto",
+      "justificativa": "Uma interface de RPG desenhada no terminal.",
+      "transicao": "corte_seco"
+    },
+    {
+      "id": "S02",
+      "cena_roteiro": "C02",
+      "fala_id": "F02",
+      "inicio_ms_estimado": 9000,
+      "duracao_ms_estimada": 8000,
+      "arquivo": "primitivas_terminal.png",
+      "regiao_id": "elementos_basicos",
+      "quadro_indice_base_zero": null,
+      "modo": "imagem_estatica",
+      "funcao_visual": "Linhas, bordas e fundo",
+      "justificativa": "Repita um traço na linha. Para a vertical, mude de linha e mantenha a coluna.",
+      "transicao": "corte_seco"
+    },
+    {
+      "id": "S03",
+      "cena_roteiro": "C02",
+      "fala_id": "F02",
+      "inicio_ms_estimado": 17000,
+      "duracao_ms_estimada": 9000,
+      "arquivo": "unicode_framing.png",
+      "regiao_id": "tabela_box_drawing",
+      "quadro_indice_base_zero": null,
+      "modo": "imagem_estatica",
+      "funcao_visual": "Cantos unem as bordas",
+      "justificativa": "Em C, imprima os glifos como cadeias UTF-8.",
+      "transicao": "corte_seco"
+    },
+    {
+      "id": "S04",
+      "cena_roteiro": "C03",
+      "fala_id": "F03",
+      "inicio_ms_estimado": 26000,
+      "duracao_ms_estimada": 12000,
+      "arquivo": "interface_com_primitivas2.gif",
+      "regiao_id": "composicao_paineis",
+      "quadro_indice_base_zero": 0,
+      "modo": "quadro_estatico",
+      "funcao_visual": "Espaços pintam o fundo",
+      "justificativa": "O fundo colorido dos espaços preenche as células do cabeçalho.",
+      "transicao": "corte_seco"
+    },
+    {
+      "id": "S05",
+      "cena_roteiro": "C04",
+      "fala_id": "F04",
+      "inicio_ms_estimado": 38000,
+      "duracao_ms_estimada": 7000,
+      "arquivo": "interface_com_primitivas2.gif",
+      "regiao_id": "composicao_paineis",
+      "quadro_indice_base_zero": 1,
+      "modo": "quadro_estatico",
+      "funcao_visual": "Uma função, duas caixas",
+      "justificativa": "Mude a posição. O tamanho também é parâmetro.",
+      "transicao": "corte_seco"
+    },
+    {
+      "id": "S06",
+      "cena_roteiro": "C04",
+      "fala_id": "F04",
+      "inicio_ms_estimado": 45000,
+      "duracao_ms_estimada": 5000,
+      "arquivo": "interface_com_primitivas2.gif",
+      "regiao_id": "composicao_paineis",
+      "quadro_indice_base_zero": 2,
+      "modo": "quadro_estatico",
+      "funcao_visual": "A barra ganha seu painel",
+      "justificativa": "A moldura e os blocos da barra têm papéis diferentes.",
+      "transicao": "corte_seco"
+    },
+    {
+      "id": "S07",
+      "cena_roteiro": "C04",
+      "fala_id": "F04",
+      "inicio_ms_estimado": 50000,
+      "duracao_ms_estimada": 7000,
+      "arquivo": "interface_com_primitivas2.gif",
+      "regiao_id": "composicao_paineis",
+      "quadro_indice_base_zero": 3,
+      "modo": "quadro_estatico",
+      "funcao_visual": "As primitivas compõem a tela",
+      "justificativa": "Reutilize as mesmas operações para outros painéis.",
+      "transicao": "corte_seco"
+    }
+  ],
+  "artefatos": [
+    {
+      "caminho": "/workspace/artifacts/V14-004/V14-004.mp4",
+      "bytes": 1335575,
+      "sha256": "df024fcd5539fec3cf7137bf3db9092360df587650d4e2deaaa6c84ea634f93c"
+    },
+    {
+      "caminho": "videos/V14-004/evidencias/cortes.jpg",
+      "bytes": 174962,
+      "sha256": "2419901410adc6439b6f762bbd23d1ad5d35c10e8ddb1e9755c58de9f9c55e4f"
+    },
+    {
+      "caminho": "videos/V14-004/evidencias/regioes.jpg",
+      "bytes": 163651,
+      "sha256": "59b51d7f695ed80038c15d575030652038556b3bb299940d76cfa1afe35082f2"
+    },
+    {
+      "caminho": "videos/V14-004/evidencias/video-1.jpg",
+      "bytes": 190895,
+      "sha256": "6aa527622d2a61716d32c720eef2b29908a8fa1f74403d7a437cd0c9956e4bc8"
+    },
+    {
+      "caminho": "videos/V14-004/evidencias/video-2.jpg",
+      "bytes": 138835,
+      "sha256": "5e89632fa3c4b9411e422c9114c115788d1ba4efed34bfd02b628bb07cf20b4c"
+    }
+  ],
+  "validacoes": [
+    "ffprobe: perfil, quadro e cortes",
+    "ffmpeg: decodificação integral sem erro",
+    "Confronto de amostras de todos os segmentos e dos cortes",
+    "Hashes de fontes e estrutura do roteiro conferidos"
+  ],
+  "limitacoes": [
+    "Homologação editorial do roteiro, das regiões propostas e da montagem.",
+    "Gravação humana e sincronização para entrega final."
+  ],
+  "autorizacao": "Pedido explícito de produzir o MP4 V14-004 após aprovação da PR #57; entrega visual sem áudio definitivo ou autorização de síntese."
+}
