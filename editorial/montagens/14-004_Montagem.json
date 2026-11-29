@@ -1,0 +1,146 @@
+{
+  "schema_version": "draft-1",
+  "video_id": "V14-004",
+  "status": "PROPOSTO",
+  "formato": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "proporcao_preservada": true,
+    "fundo": "neutro"
+  },
+  "tipo_entrega": "PREVIA_SEM_AUDIO",
+  "fontes": {
+    "revisao_base": "b1dd09ff6add900e41bb4b4b6e234a817db0d3e5",
+    "dossie": {
+      "caminho": "editorial/dossies/14_Dossie_Editorial.docx",
+      "sha256": "95e5ab1fe45f2b562694654990b31394ccd67594bae423700f382f6d097a8dee"
+    },
+    "roteiro": {
+      "caminho": "editorial/roteiros/14-004_Roteiro_Individual.docx",
+      "sha256": "d5ebbe40fb00d3a46ed9b0f16364de9aa5774b5ed4b07a67601af546bed9f613"
+    },
+    "mapa": {
+      "caminho": "14_Terminal_IO/14_Mapa_Espacial.json",
+      "sha256": "2a6d433dca954408fdde1b5d4ffa2363f884023de0f8cb51dbefe3050cac864d"
+    },
+    "originais": [
+      {
+        "caminho": "14_Terminal_IO/interface_com_primitivas2.gif",
+        "sha256": "07fce054b72897ab02da4425130dcc212e36d5354266cdfea93d452962a4a77f"
+      },
+      {
+        "caminho": "14_Terminal_IO/primitivas_terminal.png",
+        "sha256": "ebdc273007228282ae8dd45646bef3343afb883eeaae55fcb2a282d1881eadb6"
+      },
+      {
+        "caminho": "14_Terminal_IO/unicode_framing.png",
+        "sha256": "23325f95fb4154f93840efe4a7c3e73aec835b263ff732236ccfb060aad9a84b"
+      }
+    ]
+  },
+  "segmentos": [
+    {
+      "id": "S01",
+      "cena_roteiro": "C01",
+      "fala_id": "F01",
+      "inicio_ms_estimado": 0,
+      "duracao_ms_estimada": 9000,
+      "arquivo": "interface_com_primitivas2.gif",
+      "regiao_id": "composicao_paineis",
+      "quadro_indice_base_zero": 3,
+      "modo": "quadro_estatico",
+      "funcao_visual": "O painel é feito de texto",
+      "justificativa": "Uma interface de RPG desenhada no terminal.",
+      "transicao": "corte_seco"
+    },
+    {
+      "id": "S02",
+      "cena_roteiro": "C02",
+      "fala_id": "F02",
+      "inicio_ms_estimado": 9000,
+      "duracao_ms_estimada": 8000,
+      "arquivo": "primitivas_terminal.png",
+      "regiao_id": "elementos_basicos",
+      "quadro_indice_base_zero": null,
+      "modo": "imagem_estatica",
+      "funcao_visual": "Linhas, bordas e fundo",
+      "justificativa": "Repita um traço na linha. Para a vertical, mude de linha e mantenha a coluna.",
+      "transicao": "corte_seco"
+    },
+    {
+      "id": "S03",
+      "cena_roteiro": "C02",
+      "fala_id": "F02",
+      "inicio_ms_estimado": 17000,
+      "duracao_ms_estimada": 9000,
+      "arquivo": "unicode_framing.png",
+      "regiao_id": "tabela_box_drawing",
+      "quadro_indice_base_zero": null,
+      "modo": "imagem_estatica",
+      "funcao_visual": "Cantos unem as bordas",
+      "justificativa": "Em C, imprima os glifos como cadeias UTF-8.",
+      "transicao": "corte_seco"
+    },
+    {
+      "id": "S04",
+      "cena_roteiro": "C03",
+      "fala_id": "F03",
+      "inicio_ms_estimado": 26000,
+      "duracao_ms_estimada": 12000,
+      "arquivo": "interface_com_primitivas2.gif",
+      "regiao_id": "composicao_paineis",
+      "quadro_indice_base_zero": 0,
+      "modo": "quadro_estatico",
+      "funcao_visual": "Espaços pintam o fundo",
+      "justificativa": "O fundo colorido dos espaços preenche as células do cabeçalho.",
+      "transicao": "corte_seco"
+    },
+    {
+      "id": "S05",
+      "cena_roteiro": "C04",
+      "fala_id": "F04",
+      "inicio_ms_estimado": 38000,
+      "duracao_ms_estimada": 7000,
+      "arquivo": "interface_com_primitivas2.gif",
+      "regiao_id": "composicao_paineis",
+      "quadro_indice_base_zero": 1,
+      "modo": "quadro_estatico",
+      "funcao_visual": "Uma função, duas caixas",
+      "justificativa": "Mude a posição. O tamanho também é parâmetro.",
+      "transicao": "corte_seco"
+    },
+    {
+      "id": "S06",
+      "cena_roteiro": "C04",
+      "fala_id": "F04",
+      "inicio_ms_estimado": 45000,
+      "duracao_ms_estimada": 5000,
+      "arquivo": "interface_com_primitivas2.gif",
+      "regiao_id": "composicao_paineis",
+      "quadro_indice_base_zero": 2,
+      "modo": "quadro_estatico",
+      "funcao_visual": "A barra ganha seu painel",
+      "justificativa": "A moldura e os blocos da barra têm papéis diferentes.",
+      "transicao": "corte_seco"
+    },
+    {
+      "id": "S07",
+      "cena_roteiro": "C04",
+      "fala_id": "F04",
+      "inicio_ms_estimado": 50000,
+      "duracao_ms_estimada": 7000,
+      "arquivo": "interface_com_primitivas2.gif",
+      "regiao_id": "composicao_paineis",
+      "quadro_indice_base_zero": 3,
+      "modo": "quadro_estatico",
+      "funcao_visual": "As primitivas compõem a tela",
+      "justificativa": "Reutilize as mesmas operações para outros painéis.",
+      "transicao": "corte_seco"
+    }
+  ],
+  "pendencias": [
+    "Homologação editorial do roteiro, das regiões propostas e da montagem.",
+    "Gravação humana e sincronização para entrega final."
+  ]
+}
