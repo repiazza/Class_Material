@@ -1,7 +1,7 @@
 # Protocolo de roteiro individual
 
 > **Identificador:** `curadoria/roteiro_individual`  
-> **Versão:** `0.2.0` — seleção explícita do dossiê de entrada, preservada a fonte exclusiva\
+> **Versão:** `0.2.1` — condução narrativa contextualizada, preservada a fonte exclusiva\
 > **Estado:** PROPOSTO — sujeito à homologação humana  
 > **Escopo:** transformação de um candidato de dossiê editorial em roteiro individual pré-edição  
 > **Referência estrutural:** `editorial/roteiros/01-003_Roteiro_Individual.docx`
@@ -69,6 +69,8 @@ Não inventar exemplos técnicos, afirmações, mídias, caminhos de arquivo ou 
 
 Preservar os nomes dos arquivos de mídia tal como documentados no dossiê. Referenciar sua função editorial sem afirmar que seu conteúdo visual foi inspecionado. Uma referência visual proposta não equivale a uma mídia final homologada.
 
+Desenvolva a intenção do candidato como uma exposição de professor. Estabeleça uma situação, pergunta ou dificuldade que dê ao espectador uma razão para acompanhar a explicação. Faça as transições decorrerem das ideias já apresentadas e conduza a conclusão de volta à motivação inicial. Use as referências visuais para observar, comparar ou demonstrar pontos concretos no momento adequado. Uma cena pode continuar um raciocínio iniciado na anterior, e a mesma imagem pode sustentar mais de uma passagem. Perguntas retóricas, antecipações e analogias são recursos opcionais. Escolha-os conforme o candidato e a evidência disponível.
+
 ## 7. Fronteira com a produção audiovisual
 
 O roteiro é um **artefato de pré-edição**. Não definir obrigatoriamente efeitos, transições, enquadramentos, tipografia, legendas finais, parâmetros de renderização, duração exata de quadros ou operações de software.
@@ -89,6 +91,8 @@ Verificar:
 - Correspondência com um candidato existente no dossiê correto.
 - Presença de falas completas, legíveis e organizadas por cenas/takes.
 - Tempos coerentes entre si e duração total explicitamente estimada, sem lacunas ou sobreposições acidentais não explicadas.
+- Leitura do texto corrido em voz alta ou leitura crítica para oralidade: conferir se o raciocínio progride entre ideias, se as transições são motivadas e se a conclusão responde à abertura. Subdivisões em cenas não devem ser necessárias para perceber esse encadeamento.
+- Conferência conjunta de fala e visual: a mídia deve ter função demonstrativa identificável. Referências como “observe estas duas caixas” são adequadas quando orientam a atenção para evidência relevante. A leitura corrida não exige que essa demonstração seja plenamente compreensível sem a imagem.
 - Materiais visuais identificados com os nomes documentados e associados a funções narrativas.
 - Fidelidade à tese, à promessa, aos limites e aos riscos relevantes do candidato.
 - Ausência de alegações de inspeção visual, ensaio ou validação audiovisual não realizados.
@@ -105,3 +109,8 @@ Não exigir aprovações intermediárias para escolhas redacionais ordinárias. 
 ## 11. Critério de sucesso
 
 O roteiro é bem-sucedido quando um apresentador consegue **ensaiar e gravar as falas** e um futuro editor consegue **entender o que deve ser mostrado e por quê, ao longo do tempo**, sem precisar reconstruir a narrativa a partir do dossiê. A edição técnica permanece uma etapa independente e futura.
+
+## 12. Histórico de evolução
+
+- `0.2.0`: seleção explícita do dossiê de entrada e preservação da fonte exclusiva.
+- `0.2.1` (proposta): explicita a condução narrativa contextualizada e sua avaliação na leitura corrida e no confronto com as referências visuais. Preserva os artefatos, estados e limites editoriais vigentes.
