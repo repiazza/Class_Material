@@ -62,7 +62,7 @@ Na geração de dossiês editoriais, a consulta documental é suficiente para fu
 **Elaboração**
 
 1. Descubra oportunidades narrativas fundamentadas nas fontes, em vez de enumerar assuntos. Considere combinações e desdobramentos conceituais e justifique, no fundamento didático, por que cada candidato merece um vídeo próprio, conforme a seção 3.1 do protocolo.
-2. Desenvolva os candidatos conforme o protocolo vigente, incluindo narrativas preliminares faláveis e storyboards editoriais.
+2. Desenvolva os candidatos conforme o protocolo vigente, incluindo narrativas preliminares faláveis, com raciocínio pedagógico contínuo, e storyboards que sustentem sua demonstração.
 3. Não utilize dossiês anteriores como fonte de conteúdo, fundamentação, seleção de candidatos, narrativas ou decisões editoriais. É permitida a consulta ao dossiê piloto exclusivamente como referência de apresentação e organização documental, conforme curadoria/protocolo_roteirizacao.md, sem impor quantidade fixa de candidatos ou reproduzir suas propostas.
 4. Compare as propostas antes de concluir o dossiê: diferencie autonomia narrativa, alternativas de hook, sobreposições e possibilidades de combinação. Não imponha quantidade mínima, máxima ou esperada; evite repetição narrativa e preserve diferenças pedagogicamente justificadas, IDs e decisões existentes.
 5. Não transforme automaticamente candidatos em roteiros definitivos. Todos devem permanecer no estado `PROPOSTO`, aguardando escolha e deliberação humana.
@@ -98,7 +98,7 @@ Quando solicitado a desenvolver um roteiro individual para um candidato `VNN-XXX
 
 **Elaboração e entrega**
 
-1. Desenvolva falas completas e naturais, organizadas por cenas/takes com tempos estimados e função dos materiais visuais. Admita sincronismo flexível, mas pedagogicamente coerente, entre narração e imagem.
+1. Desenvolva falas completas e naturais, organizadas por cenas/takes com tempos estimados e função dos materiais visuais. Avalie a continuidade e a oralidade pelo texto corrido e confira a função demonstrativa das mídias conforme o protocolo específico. Admita sincronismo flexível, mas pedagogicamente coerente, entre narração e imagem.
 2. Gere o DOCX em `editorial/roteiros/NN-XXX_Roteiro_Individual.docx` (sem o prefixo `V` no nome do arquivo); inclua texto corrido para ensaio e pendências efetivas, conforme o protocolo específico.
 3. Mantenha o roteiro no estado `PROPOSTO`. Não antecipe especificações técnicas de edição, aprovação editorial ou produção audiovisual.
 4. Valide o documento e a correspondência com o dossiê selecionado. Preserve as convenções de ID e saída; a seleção de um experimental não o promove a ID oficial. Registre conflitos de ID, caminho ou saída para decisão humana; não sobrescreva roteiro existente sem autorização explícita nem invente solução silenciosa.

@@ -77,8 +77,8 @@ A existência de um protocolo não comprova implementação, demonstração ou h
 | [Protocolo de montagem audiovisual](curadoria/protocolo_montagem_audiovisual.md) | Não declarado no cabeçalho; consultar a fonte. | proposta sujeita à homologação humana. |
 | [Protocolo de retroalimentação e tratamento de inconsistências](curadoria/protocolo_retroalimentacao.md) | Não declarado no cabeçalho; consultar a fonte. | protocolo operacional sujeito à homologação humana. |
 | [Protocolo de revisão audiovisual](curadoria/protocolo_revisao_audiovisual.md) | Não declarado no cabeçalho; consultar a fonte. | proposta de protocolo operacional, sujeita à homologação humana. |
-| [Protocolo de roteirização e leitura de dossiês](curadoria/protocolo_roteirizacao.md) | `0.3.0` — descoberta e comparação de oportunidades narrativas | PROPOSTO — evolução sujeita à homologação humana; preservadas as regras de fundamentação, desenvolvimento narrativo e integração editorial |
-| [Protocolo de roteiro individual](curadoria/protocolo_roteiro_individual.md) | `0.2.0` — seleção explícita do dossiê de entrada, preservada a fonte exclusiva | PROPOSTO — sujeito à homologação humana |
+| [Protocolo de roteirização e leitura de dossiês](curadoria/protocolo_roteirizacao.md) | `0.3.1` — condução narrativa contextualizada nos dossiês | PROPOSTO — evolução sujeita à homologação humana; preservadas as regras de fundamentação, desenvolvimento narrativo e integração editorial |
+| [Protocolo de roteiro individual](curadoria/protocolo_roteiro_individual.md) | `0.2.1` — condução narrativa contextualizada, preservada a fonte exclusiva | PROPOSTO — sujeito à homologação humana |
 
 ### Artefatos observáveis
 

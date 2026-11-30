@@ -1,7 +1,7 @@
 # Protocolo de roteirização e leitura de dossiês
 
 > **Identificador:** `curadoria/roteirizacao`  
-> **Versão:** `0.3.0` — descoberta e comparação de oportunidades narrativas
+> **Versão:** `0.3.1` — condução narrativa contextualizada nos dossiês
 > **Escopo:** dossiês editoriais de tópicos, seleção de candidatos e encaminhamento para roteiros individuais pré-edição e futura produção  
 > **Estado:** PROPOSTO — evolução sujeita à homologação humana; preservadas as regras de fundamentação, desenvolvimento narrativo e integração editorial
 > **Documento piloto de referência:** `editorial/dossies/01_Dossie_Editorial.docx`
@@ -150,6 +150,10 @@ A ficha deve permitir **avaliar o vídeo como proposta narrativa**, e não apena
 2. **Storyboard editorial desenvolvido.** Descrever os momentos da explicação em ordem, associando cada momento à mídia candidata ou a um elemento **explicitamente proposto para criação**. Indicar o que o espectador deve observar e como isso sustenta a fala. Incluir estimativa de duração total e, quando útil, faixas aproximadas por momento para avaliar a viabilidade no formato curto. Não inventar tempos de GIF, recortes, destaques ou elementos existentes na mídia; separar o que é `DOCUMENTADO` do que é `PROPOSTA_EDITORIAL` ou `VALIDAR_NA_PRODUCAO`. Tempos editoriais são indicativos, não marcações executáveis.
 3. **Variedade de abordagem.** Apresentar hooks e possibilidades narrativas que representem diferenças reais de pergunta, exemplo, contraste, surpresa ou progressão didática, quando houver fundamento para isso. Evitar alternativas meramente parafraseadas e fichas mecanicamente idênticas. Não criar quantidade artificial de candidatos nem comprometer a precisão conceitual para obter variedade.
 
+**Condução narrativa contextualizada.** Antes de distribuir a fala entre mídias, desenvolva o raciocínio que realiza a promessa do candidato. Explicite o que motiva a explicação, conecte as ideias pelo que uma permite entender da seguinte e retome a pergunta ou dificuldade inicial na conclusão. Escolha o storyboard pela contribuição demonstrativa de cada imagem, quadro ou elemento proposto. A ordem do acervo e as trocas de mídia não determinam a progressão da fala. Uma pergunta, comparação, hipótese ou convite à observação pode ajudar quando tem função pedagógica. Uma exposição direta também pode cumprir o objetivo.
+
+Ao revisar a narrativa preliminar, leia-a como uma fala contínua. Verifique se a motivação se mantém, se as passagens fazem sentido e se a conclusão entrega a promessa. Releia com o storyboard para verificar o que cada representação permite observar. A explicação pode depender da demonstração visual para mostrar um detalhe. A troca de imagem, por si só, não deve carregar o nexo entre as ideias.
+
 **Critério de suficiência:** ao ler a ficha, o responsável humano deve conseguir imaginar a explicação, avaliar seu interesse e julgar se as mídias documentadas sustentam a demonstração, sem precisar escrever o roteiro por conta própria. Se faltarem evidências para uma referência visual específica, registrar a lacuna ou reformular a proposta; não preencher o vazio com uma afirmação não documentada.
 
 
@@ -205,3 +209,5 @@ A locução sintética do vídeo-guia é **referência de ritmo**, não texto a 
 - `0.2.4` (proposta): inclusão do roteiro individual pré-edição como etapa editorial independente; reconhecimento da convenção `NN-XXX_Roteiro_Individual.docx` e remissão ao protocolo específico, sem alteração das regras de geração dos dossiês.
 
 - `0.3.0` (proposta): acrescenta a etapa compatível de descoberta e comparação qualitativa de oportunidades narrativas; exige justificar a autonomia de cada candidato no fundamento didático existente, sem criar campo ou alterar estados, IDs, fontes e autorizações. Preserva narrativas faláveis, storyboards desenvolvidos e a distinção candidato/alternativa. Aplica-se às futuras gerações e revisões autorizadas; não regenera dossiês existentes nem migra suas decisões automaticamente.
+
+- `0.3.1` (proposta): explicita como desenvolver e avaliar a continuidade da narrativa preliminar com o storyboard existente. Preserva fontes, campos, estados e responsabilidades.
