@@ -1,6 +1,6 @@
 {
   "schema": "mapa_espacial_capitulo",
-  "versao": "0.2",
+  "versao": "0.3",
   "capitulo": "14_Terminal_IO",
   "fonte_semantica": "14_Catalogo_Semantico.docx",
   "sistema_coordenadas": "[x0,y0,x1,y1] normalizado entre 0 e 1, origem no canto superior esquerdo",
@@ -180,6 +180,28 @@
             0.137,
             0.443,
             0.535
+          ],
+          "confianca": "autoauditada_visualmente"
+        }
+      ]
+    },
+    {
+      "arquivo": "RGB_interface.png",
+      "tipo": "png",
+      "dimensoes_px": [
+        1536,
+        1024
+      ],
+      "sha256": "83c5f275b44fec1642c2d46e5a65e39ca02ee886e0739109993662610ba1b7b1",
+      "regioes": [
+        {
+          "id": "grade_regioes_rpg",
+          "descricao": "Quadro de coordenadas, dimensões e áreas; liga posições às regiões de HP e mensagens.",
+          "bbox_normalizada": [
+            0.007,
+            0.645,
+            0.575,
+            0.982
           ],
           "confianca": "autoauditada_visualmente"
         }

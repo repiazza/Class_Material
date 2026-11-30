@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0",
+  "video_id": "V14-003",
+  "tipo_entrega": "REFERENCIA",
+  "estado": "GERADO_OK",
+  "data_utc": "2026-11-30T18:36:09.383100+00:00",
+  "ferramentas": {
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers",
+    "piper-tts": "1.8.0"
+  },
+  "fontes": {
+    "revisao_base": "635f3031a88186c82a7bbd5bfa6eb427eeb5a8df",
+    "roteiro": {
+      "caminho": "editorial/roteiros/14-003_Roteiro_Individual.docx",
+      "sha256": "4b0e52240120680312ddf212f254c569ad7f269835f2267c639f2bb5dbb9e783"
+    },
+    "mapa": {
+      "caminho": "14_Terminal_IO/14_Mapa_Espacial.json",
+      "sha256": "c5f17036fd8d8d41781f8dfe08d0f28b4fb74e1633e238b1eef51c8a99114273"
+    },
+    "originais": [
+      {
+        "caminho": "14_Terminal_IO/RGB_interface.png",
+        "sha256": "83c5f275b44fec1642c2d46e5a65e39ca02ee886e0739109993662610ba1b7b1"
+      },
+      {
+        "caminho": "14_Terminal_IO/animated_terminal.gif",
+        "sha256": "3a1466557e943b5ec33a6a8aaf26261aead3cfa9b67a66ce83bab58e8f19f465"
+      },
+      {
+        "caminho": "14_Terminal_IO/terminal_xy.png",
+        "sha256": "d07ee90092b99724579492ab9fab76c84257464f19902ea57d1bc166ae1d8794"
+      }
+    ],
+    "plano": {
+      "caminho": "editorial/montagens/14-003_Montagem.json",
+      "bytes": 7306,
+      "sha256": "60ac514a93532cedd92b28239323f442c1eb8c07d0a28b9ed31940c6566f86af"
+    }
+  },
+  "audio_referencia": {
+    "modalidade": "sintetica_pt_BR",
+    "voz": "Piper pt_BR-faber-medium",
+    "modelo_sha256": "75e913eb463db0b6ac7ddf68d3e4c9ac19ace36dc3b710a81039b448352b8ffc",
+    "config_sha256": "6b6801319e5a70aa4d75c63343515f55d1cd671ecd1ac511586bc16216812261",
+    "length_scale": 1.12,
+    "taxa_amostras": 22050,
+    "sha256": "4747ba05a541fc85d07e384d1df01da8391a9222768275cce593dde4aa419750"
+  },
+  "perfil": {
+    "largura": 1080,
+    "altura": 1920,
+    "fps": 30,
+    "codec_video": "h264",
+    "pix_fmt": "yuv420p",
+    "codec_audio": "aac",
+    "taxa_audio": 22050,
+    "canais_audio": 1,
+    "duracao_video_s": 54.3,
+    "duracao_audio_s": 54.3,
+    "quadros": 1629
+  },
+  "segmentos": [
+    {
+      "id": "S01",
+      "cena_roteiro": "C01",
+      "arquivo": "animated_terminal.gif",
+      "regiao_id": "painel_rpg",
+      "quadro_indice_base_zero": 0,
+      "funcao_visual": "Vida cheia",
+      "modo": "quadro_estatico",
+      "transicao": "corte_seco",
+      "inicio_quadro": 0,
+      "duracao_quadros": 30,
+      "inicio_ms_medido": 0.0,
+      "duracao_ms_medida": 1000.0,
+      "locucao": []
+    },
+    {
+      "id": "S02",
+      "cena_roteiro": "C01",
+      "arquivo": "animated_terminal.gif",
+      "regiao_id": "painel_rpg",
+      "quadro_indice_base_zero": 1,
+      "funcao_visual": "Dano: vida e status mudam",
+      "modo": "quadro_estatico",
+      "transicao": "corte_seco",
+      "inicio_quadro": 30,
+      "duracao_quadros": 426,
+      "inicio_ms_medido": 1000.0,
+      "duracao_ms_medida": 14200.0,
+      "locucao": [
+        {
+          "texto": "A vida do personagem caiu de cem para setenta e cinco.",
+          "inicio_amostra": 22050,
+          "fim_amostra": 109858
+        },
+        {
+          "texto": "A barra encolheu e o status mudou.",
+          "inicio_amostra": 114048,
+          "fim_amostra": 170368
+        },
+        {
+          "texto": "Agora repare no nome e nos atributos: continuam no mesmo lugar.",
+          "inicio_amostra": 174558,
+          "fim_amostra": 265438
+        },
+        {
+          "texto": "Por que não precisamos desenhar tudo de novo?",
+          "inicio_amostra": 269628,
+          "fim_amostra": 328252
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "cena_roteiro": "C02",
+      "arquivo": "terminal_xy.png",
+      "regiao_id": "grade_coordenadas",
+      "quadro_indice_base_zero": null,
+      "funcao_visual": "Cada campo tem um endereço",
+      "modo": "imagem_estatica",
+      "transicao": "corte_seco",
+      "inicio_quadro": 456,
+      "duracao_quadros": 206,
+      "inicio_ms_medido": 15200.0,
+      "duracao_ms_medida": 6866.667,
+      "locucao": [
+        {
+          "texto": "Pense no terminal como uma grade.",
+          "inicio_amostra": 335160,
+          "fim_amostra": 383800
+        },
+        {
+          "texto": "A coluna diz quanto andar para o lado.",
+          "inicio_amostra": 387990,
+          "fim_amostra": 435350
+        },
+        {
+          "texto": "A linha diz quanto descer.",
+          "inicio_amostra": 439540,
+          "fim_amostra": 479732
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "cena_roteiro": "C02",
+      "arquivo": "RGB_interface.png",
+      "regiao_id": "grade_regioes_rpg",
+      "quadro_indice_base_zero": null,
+      "funcao_visual": "Posições reservadas",
+      "modo": "imagem_estatica",
+      "transicao": "corte_seco",
+      "inicio_quadro": 662,
+      "duracao_quadros": 183,
+      "inicio_ms_medido": 22066.667,
+      "duracao_ms_medida": 6100.0,
+      "locucao": [
+        {
+          "texto": "Quando você desenha o painel inicial, já pode reservar um endereço para a vida e outro para o status.",
+          "inicio_amostra": 486570,
+          "fim_amostra": 614314
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "cena_roteiro": "C03",
+      "arquivo": "RGB_interface.png",
+      "regiao_id": "grade_regioes_rpg",
+      "quadro_indice_base_zero": null,
+      "funcao_visual": "Visite os dois campos",
+      "modo": "imagem_estatica",
+      "transicao": "corte_seco",
+      "inicio_quadro": 845,
+      "duracao_quadros": 266,
+      "inicio_ms_medido": 28166.667,
+      "duracao_ms_medida": 8866.667,
+      "locucao": [
+        {
+          "texto": "Quando chega um novo valor, leve o cursor até o campo de vida e escreva o número e a barra.",
+          "inicio_amostra": 621075,
+          "fim_amostra": 741907
+        },
+        {
+          "texto": "Vá ao outro endereço para trocar a mensagem.",
+          "inicio_amostra": 746097,
+          "fim_amostra": 809585
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "cena_roteiro": "C03",
+      "arquivo": "animated_terminal.gif",
+      "regiao_id": "painel_rpg",
+      "quadro_indice_base_zero": 2,
+      "funcao_visual": "Preserve a moldura",
+      "modo": "quadro_estatico",
+      "transicao": "corte_seco",
+      "inicio_quadro": 1111,
+      "duracao_quadros": 203,
+      "inicio_ms_medido": 37033.333,
+      "duracao_ms_medida": 6766.667,
+      "locucao": [
+        {
+          "texto": "Se precisar limpar o texto anterior, limpe só o interior do campo.",
+          "inicio_amostra": 816585,
+          "fim_amostra": 900809
+        },
+        {
+          "texto": "Assim a moldura também fica no lugar.",
+          "inicio_amostra": 904999,
+          "fim_amostra": 959271
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "cena_roteiro": "C04",
+      "arquivo": "animated_terminal.gif",
+      "regiao_id": "painel_rpg",
+      "quadro_indice_base_zero": 3,
+      "funcao_visual": "Recuperação",
+      "modo": "quadro_estatico",
+      "transicao": "corte_seco",
+      "inicio_quadro": 1314,
+      "duracao_quadros": 315,
+      "inicio_ms_medido": 43800.0,
+      "duracao_ms_medida": 10500.0,
+      "locucao": [
+        {
+          "texto": "Na recuperação, a barra volta a crescer.",
+          "inicio_amostra": 965790,
+          "fim_amostra": 1027486
+        },
+        {
+          "texto": "É uma simulação, mas a ideia vale para cada estado: desenhe a estrutura uma vez e escreva só nos campos que mudaram.",
+          "inicio_amostra": 1031676,
+          "fim_amostra": 1190908
+        }
+      ]
+    }
+  ],
+  "artefatos": [
+    {
+      "caminho": "/workspace/artifacts/V14-003/V14-003.mp4",
+      "bytes": 4541328,
+      "sha256": "1631d05118565cd8a16415ad8120d5f6fa55b7bea094f4df4f61d6931a48c7a3"
+    },
+    {
+      "caminho": "/workspace/artifacts/V14-003/V14-003_Audio_Referencia.wav",
+      "bytes": 2394674,
+      "sha256": "4747ba05a541fc85d07e384d1df01da8391a9222768275cce593dde4aa419750"
+    },
+    {
+      "caminho": "videos/V14-003/evidencias/cortes.jpg",
+      "bytes": 161613,
+      "sha256": "7c7bf37278e96b4b2f8ead222bfb4140a6f0b3a0e62eb063a2d44af74ce3d6ee"
+    },
+    {
+      "caminho": "videos/V14-003/evidencias/projecao-grade-rpg.jpg",
+      "bytes": 71969,
+      "sha256": "5dbd77345d5d96719d9d83ca47f421be3cc3c0337a783ca9820665207c813915"
+    },
+    {
+      "caminho": "videos/V14-003/evidencias/video-1.jpg",
+      "bytes": 123190,
+      "sha256": "55e7ed692813abc949652740b389d283de928d2943276e85e088a446b3f71db2"
+    },
+    {
+      "caminho": "videos/V14-003/evidencias/video-2.jpg",
+      "bytes": 94825,
+      "sha256": "8f6413c7d275977b44d7022875b1f8345b10d7aab1c60c2e3aff189718af9035"
+    }
+  ],
+  "validacoes": [
+    "Decodificação integral dos dois streams.",
+    "Sete quadros de início de segmento confirmados; comparações visuais em amostras antes e depois dos seis cortes.",
+    "Todas as frases com sinal no AAC em seus intervalos medidos; sem saturação nas amostras e sem diferença de duração superior a um quadro."
+  ],
+  "limitacoes": [
+    "A validação temporal do áudio não comprova pronúncia percebida nem naturalidade para o avaliador.",
+    "Sem legendas incorporadas, SRT final ou homologação editorial."
+  ]
+}
