@@ -32,3 +32,24 @@ Cada linha identifica uma oportunidade pela ficha de origem, sem atribuição de
 **Deliberação humana** pendente para propostas e relações. Todos os candidatos permanecem PROPOSTO.
 
 **Encaminhamento para roteiro** sem autorização registrada. A continuidade exige indicação explícita do candidato e do dossiê 1.0 como fonte do roteiro. A montagem depende desse roteiro e das verificações de mídia e mapa.
+
+## Atualização 1.1 — Projeto Tetris
+
+**Fonte complementar** [14_Dossie_Editorial_Suplemento_Tetris.docx](../dossies/14_Dossie_Editorial_Suplemento_Tetris.docx), v1.0. O dossiê canônico v1.0 permanece a fonte das fichas anteriores, sem alteração de versão ou conteúdo. Este registro acrescenta a descoberta e a consolidação dos materiais novos.
+
+| Candidato do suplemento | Pergunta central | Demonstração e conclusão |
+|---|---|---|
+| V14-006 — Por que uma célula ocupa duas colunas? | Como converter a posição lógica em posição do cursor? | Compara grades e calcula a coluna de escrita a partir da origem interna e da largura da célula. |
+| V14-007 — Como girar uma peça sem movê-la? | Como alterar a orientação sem deslocar a origem? | Segue a cópia horária para uma matriz separada e compara regiões de giro 3 × 3 e 4 × 4. |
+| V14-008 — Por que a peça deixa um rastro? | Qual estado permite limpar só as células antigas? | Acompanha o apagamento anterior, a transformação e o desenho posterior com a moldura preservada. |
+| V14-009 — Como a tecla vira ação sem esperar Enter? | Quando a entrada chega ao programa e como vira ação? | Contrasta linha confirmada e leitura de bytes, acompanha o despacho e volta à restauração do terminal. |
+
+- **V14-004 e V14-006 — INDEPENDENTE.** A moldura dá contexto à origem interna, mas o novo candidato resolve a conversão entre unidades de grade.
+- **V14-006 e V14-007 — INDEPENDENTE.** A conversão preserva a forma e muda a posição de escrita. O giro permuta células e conserva a origem lógica.
+- **V14-003 e V14-008 — SOBREPOSICAO_PARCIAL.** Ambos preservam áreas estáticas. O painel de HP atualiza endereços fixos; a peça precisa do estado anterior para localizar o que apagar.
+- **V14-008 e V14-009 — SOBREPOSICAO_PARCIAL.** O exercício interativo sustenta ambos. Um candidato resolve a ordem de redesenho e o outro explica a semântica da entrada e o despacho.
+- **V14-001 e V14-009 — INDEPENDENTE.** O primeiro restaura a apresentação SGR. O segundo recupera os atributos POSIX realmente salvos, relacionados à entrada.
+
+**Histórico de encaminhamentos.** O registro v1.0 acima retrata a deliberação à época de sua abertura. Posteriormente o responsável selecionou V14-004, com a prévia documentada na PR #58, e V14-003, com roteiro na PR #60 e referência experimental na PR #61. As autorizações permanecem restritas aos respectivos artefatos e não estabelecem homologação editorial geral.
+
+**Deliberação desta atualização.** V14-006 a V14-009 permanecem PROPOSTO. Relações e escolhas aguardam revisão humana. Nenhum dos novos candidatos tem encaminhamento autorizado para roteiro, montagem ou produção.

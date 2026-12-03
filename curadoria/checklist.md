@@ -650,3 +650,35 @@ Fontes: checkout `725b9f4`; hashes abaixo. Evidência é o original identificado
 - **Arquivo:** [unicode_ascii_utf8.png](../14_Terminal_IO/unicode_ascii_utf8.png). Ressalva registrada na ficha correspondente do catálogo.
 - **Evidência:** a saída ilustrada indica seis bytes para “lição”. Em UTF-8, l, i e o ocupam um byte cada; ç e ã, dois cada. A ficha de unicode_ascii_utf8_2.png sustenta o total de sete.
 - **Impacto e encaminhamento:** V14-005 usa o exemplo que documenta sete bytes. Encaminhar à autoria pedagógica eventual correção localizada do valor ilustrado. Sem autorização de implementação.
+
+## Capítulo 14 — Projeto Tetris
+
+### C14-P-003 — P — PENDENTE
+
+- **Fonte:** [tetris2.gif](../14_Terminal_IO/tetris2.gif), quadros 4 e 5. A grade mostra três células para I e duas para O. O exercício 5 define ambas com quatro células em matrizes de capacidade 4 × 4.
+- **Impacto e encaminhamento:** a figura não serve como referência dos dois modelos. Encaminhar à autoria a revisão das formas ou dos rótulos. A ficha registra a ressalva. Sem autorização para modificar o original.
+
+### C14-P-004 — P — PENDENTE
+
+- **Fonte:** [tetris4.png](../14_Terminal_IO/tetris4.png), quadros 4–6. A cópia rotulada de (1,0) exige destino (0,1) pela fórmula exibida. A marcação aparece em (0,0) e os estados seguintes não recompõem a permutação esperada.
+- **Impacto e encaminhamento:** para demonstrar a permutação, usar [tetris5.gif](../14_Terminal_IO/tetris5.gif). Encaminhar revisão das matrizes e do formato à autoria. O arquivo com sufixo .png contém GIF89a. Sem alteração do original.
+
+### C14-P-005 — P — PENDENTE
+
+- **Fonte:** [tetris6.gif](../14_Terminal_IO/tetris6.gif), quadros 2–4. A orientação rotulada 90° muda de lado entre quadros 2 e 3 e o desenho rotulado 180° muda entre quadros 3 e 4.
+- **Impacto e encaminhamento:** a sequência não sustenta comparação matricial exata. Usar [tetris7.gif](../14_Terminal_IO/tetris7.gif) e os exemplos do gabarito 6. Encaminhar a revisão dos rótulos e matrizes à autoria.
+
+### C14-P-006 — P — PENDENTE
+
+- **Fonte:** [terminal_non_blocking.gif](../14_Terminal_IO/terminal_non_blocking.gif), quadros 4–6. O trecho usa getchar em sondagens vazias e depois mostra uma tecla. No cenário ilustrado, a leitura de zero bytes pode marcar EOF no stream e impedir novas leituras bem-sucedidas sem limpar o indicador.
+- **Impacto e encaminhamento:** usar o contrato de read do gabarito 7 para a explicação de sondagens repetidas. Encaminhar à autoria a decisão entre explicitar clearerr e demonstrar read.
+
+### C14-P-007 — P — PENDENTE
+
+- **Fonte:** [terminal_keymap.png](../14_Terminal_IO/terminal_keymap.png). A tabela inclui espaço para queda instantânea, chama S de descida mais rápida e descreve Q, enquanto o switch ilustrado só lista a/d/s/w. A leitura retorna -1 tanto para ausência quanto para erro e usa char.
+- **Impacto e encaminhamento:** separar mapeamento ilustrativo do contrato do exercício 7, em que S desce uma célula, espaço fica fora e Q encerra. Para bytes e retornos, usar a referência de gabarito7.md. Encaminhar à autoria a adequação dos exemplos.
+
+### C14-P-008 — P — PENDENTE
+
+- **Fonte:** [tetris5.png](../14_Terminal_IO/tetris5.png). A legenda refere movimento por coordenadas, mas a comparação visual mostra orientações diferentes. [tetris4.gif](../14_Terminal_IO/tetris4.gif) ilustra retorno em Y de 4 para 2 em um só quadro.
+- **Impacto e encaminhamento:** usar tetris3.gif para demonstrar deslocamentos unitários sem rotação. Encaminhar à autoria a explicitação dos dois tipos de transformação e do salto ilustrativo.
