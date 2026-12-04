@@ -162,13 +162,13 @@ Diretórios de capítulos são descobertos na raiz. A identificação abaixo usa
 | [11_Sistemas_Operacionais](11_Sistemas_Operacionais/) | Sistemas Operacionais | 40 | [11_Catalogo_Semantico.docx](11_Sistemas_Operacionais/11_Catalogo_Semantico.docx) |
 | [12_Organizacao_Computadores](12_Organizacao_Computadores/) | Organização de Computadores | 18 | [12_Catalogo_Semantico.docx](12_Organizacao_Computadores/12_Catalogo_Semantico.docx) |
 | [13_Compilacao_Makefile](13_Compilacao_Makefile/) | Compilação e Makefile | 25 | [13_Catalogo_Semantico.docx](13_Compilacao_Makefile/13_Catalogo_Semantico.docx) |
-| [14_Terminal_IO](14_Terminal_IO/) | Terminal I/O | 79 | [14_Catalogo_Semantico.docx](14_Terminal_IO/14_Catalogo_Semantico.docx) |
+| [14_Terminal_IO](14_Terminal_IO/) | Terminal I/O | 87 | [14_Catalogo_Semantico.docx](14_Terminal_IO/14_Catalogo_Semantico.docx) |
 <!-- reconciliacao:fim organizacao -->
 
 <!-- reconciliacao:inicio inventario -->
 ## Localização dos materiais
 
-O [inventario.csv](inventario.csv) contém **370 entradas** em **14 capítulos**: **356 materiais didáticos** e **14 catálogos canônicos**. O contrato é `modulo;arquivo`; combine `modulo/arquivo` para localizar o arquivo a partir da raiz. A ordenação é estável por capítulo e caminho relativo do arquivo, preservando grafia e caixa.
+O [inventario.csv](inventario.csv) contém **378 entradas** em **14 capítulos**: **364 materiais didáticos** e **14 catálogos canônicos**. O contrato é `modulo;arquivo`; combine `modulo/arquivo` para localizar o arquivo a partir da raiz. A ordenação é estável por capítulo e caminho relativo do arquivo, preservando grafia e caixa.
 
 São elegíveis materiais PNG, JPG/JPEG, GIF, Markdown, fontes C, headers e pacotes ZIP nas áreas de materiais dos capítulos, além de `NN_Catalogo_Semantico.docx` canônico. O ZIP é uma entrada física, sem promover membros internos. A existência física não depende de homologação semântica.
 

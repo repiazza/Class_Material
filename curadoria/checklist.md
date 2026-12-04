@@ -653,32 +653,38 @@ Fontes: checkout `725b9f4`; hashes abaixo. Evidência é o original identificado
 
 ## Capítulo 14 — Projeto Tetris
 
-### C14-P-003 — P — PENDENTE
+### C14-P-003 — P — APROVADA
 
-- **Fonte:** [tetris2.gif](../14_Terminal_IO/tetris2.gif), quadros 4 e 5. A grade mostra três células para I e duas para O. O exercício 5 define ambas com quatro células em matrizes de capacidade 4 × 4.
+- **Fonte:** [tetris2.gif na revisão auditada](https://github.com/repiazza/Class_Material/blob/b3fcb71/14_Terminal_IO/tetris2.gif), quadros 4 e 5. A grade mostra três células para I e duas para O. O exercício 5 define ambas com quatro células em matrizes de capacidade 4 × 4.
 - **Impacto e encaminhamento:** a figura não serve como referência dos dois modelos. Encaminhar à autoria a revisão das formas ou dos rótulos. A ficha registra a ressalva. Sem autorização para modificar o original.
+- **Implementação validada:** I e O têm quatro células verificadas no raster de tetris2.gif, Q4 e Q5. Publicação sujeita à revisão da PR.
 
-### C14-P-004 — P — PENDENTE
+### C14-P-004 — P — APROVADA
 
-- **Fonte:** [tetris4.png](../14_Terminal_IO/tetris4.png), quadros 4–6. A cópia rotulada de (1,0) exige destino (0,1) pela fórmula exibida. A marcação aparece em (0,0) e os estados seguintes não recompõem a permutação esperada.
+- **Fonte:** [tetris4.png na revisão auditada](https://github.com/repiazza/Class_Material/blob/b3fcb71/14_Terminal_IO/tetris4.png), quadros 4–6. A cópia rotulada de (1,0) exige destino (0,1) pela fórmula exibida. A marcação aparece em (0,0) e os estados seguintes não recompõem a permutação esperada.
 - **Impacto e encaminhamento:** para demonstrar a permutação, usar [tetris5.gif](../14_Terminal_IO/tetris5.gif). Encaminhar revisão das matrizes e do formato à autoria. O arquivo com sufixo .png contém GIF89a. Sem alteração do original.
+- **Implementação validada:** Os seis quadros da permutação foram revalidados. O caminho atual é [tetris_rotacao_matriz.gif](../14_Terminal_IO/tetris_rotacao_matriz.gif). A migração precedeu a alteração binária, com hash idêntico. Publicação sujeita à revisão da PR.
 
-### C14-P-005 — P — PENDENTE
+### C14-P-005 — P — APROVADA
 
-- **Fonte:** [tetris6.gif](../14_Terminal_IO/tetris6.gif), quadros 2–4. A orientação rotulada 90° muda de lado entre quadros 2 e 3 e o desenho rotulado 180° muda entre quadros 3 e 4.
+- **Fonte:** [tetris6.gif na revisão auditada](https://github.com/repiazza/Class_Material/blob/b3fcb71/14_Terminal_IO/tetris6.gif), quadros 2–4. A orientação rotulada 90° muda de lado entre quadros 2 e 3 e o desenho rotulado 180° muda entre quadros 3 e 4.
 - **Impacto e encaminhamento:** a sequência não sustenta comparação matricial exata. Usar [tetris7.gif](../14_Terminal_IO/tetris7.gif) e os exemplos do gabarito 6. Encaminhar a revisão dos rótulos e matrizes à autoria.
+- **Implementação validada:** tetris6.gif usa o mesmo estado inicial e fecha quatro giros horários, com quatro células em cada orientação. Publicação sujeita à revisão da PR.
 
-### C14-P-006 — P — PENDENTE
+### C14-P-006 — P — APROVADA
 
-- **Fonte:** [terminal_non_blocking.gif](../14_Terminal_IO/terminal_non_blocking.gif), quadros 4–6. O trecho usa getchar em sondagens vazias e depois mostra uma tecla. No cenário ilustrado, a leitura de zero bytes pode marcar EOF no stream e impedir novas leituras bem-sucedidas sem limpar o indicador.
+- **Fonte:** [terminal_non_blocking.gif na revisão auditada](https://github.com/repiazza/Class_Material/blob/b3fcb71/14_Terminal_IO/terminal_non_blocking.gif), quadros 4–6. O trecho usa getchar em sondagens vazias e depois mostra uma tecla. No cenário ilustrado, a leitura de zero bytes pode marcar EOF no stream e impedir novas leituras bem-sucedidas sem limpar o indicador.
 - **Impacto e encaminhamento:** usar o contrato de read do gabarito 7 para a explicação de sondagens repetidas. Encaminhar à autoria a decisão entre explicitar clearerr e demonstrar read.
+- **Implementação validada:** Os exemplos usam read; PTY confirmou ausência, retomada e distinção de retornos. Publicação sujeita à revisão da PR.
 
-### C14-P-007 — P — PENDENTE
+### C14-P-007 — P — APROVADA
 
-- **Fonte:** [terminal_keymap.png](../14_Terminal_IO/terminal_keymap.png). A tabela inclui espaço para queda instantânea, chama S de descida mais rápida e descreve Q, enquanto o switch ilustrado só lista a/d/s/w. A leitura retorna -1 tanto para ausência quanto para erro e usa char.
+- **Fonte:** [terminal_keymap.png na revisão auditada](https://github.com/repiazza/Class_Material/blob/b3fcb71/14_Terminal_IO/terminal_keymap.png). A tabela inclui espaço para queda instantânea, chama S de descida mais rápida e descreve Q, enquanto o switch ilustrado só lista a/d/s/w. A leitura retorna -1 tanto para ausência quanto para erro e usa char.
 - **Impacto e encaminhamento:** separar mapeamento ilustrativo do contrato do exercício 7, em que S desce uma célula, espaço fica fora e Q encerra. Para bytes e retornos, usar a referência de gabarito7.md. Encaminhar à autoria a adequação dos exemplos.
+- **Implementação validada:** O código e o mapa de teclas seguem o exercício 7; PTY demonstrou a distinção entre ausência, erro, NUL e byte 255. Publicação sujeita à revisão da PR.
 
-### C14-P-008 — P — PENDENTE
+### C14-P-008 — P — APROVADA
 
-- **Fonte:** [tetris5.png](../14_Terminal_IO/tetris5.png). A legenda refere movimento por coordenadas, mas a comparação visual mostra orientações diferentes. [tetris4.gif](../14_Terminal_IO/tetris4.gif) ilustra retorno em Y de 4 para 2 em um só quadro.
+- **Fonte:** [tetris5.png na revisão auditada](https://github.com/repiazza/Class_Material/blob/b3fcb71/14_Terminal_IO/tetris5.png). A legenda refere movimento por coordenadas, mas a comparação visual mostra orientações diferentes. [tetris4.gif na revisão auditada](https://github.com/repiazza/Class_Material/blob/b3fcb71/14_Terminal_IO/tetris4.gif) ilustra retorno em Y de 4 para 2 em um só quadro.
 - **Impacto e encaminhamento:** usar tetris3.gif para demonstrar deslocamentos unitários sem rotação. Encaminhar à autoria a explicitação dos dois tipos de transformação e do salto ilustrativo.
+- **Implementação validada:** tetris5.png preserva a orientação na translação e tetris4.gif usa sete estados com deltas unitários. Publicação sujeita à revisão da PR.
