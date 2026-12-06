@@ -308,6 +308,7 @@ modulo;arquivo
 14_Terminal_IO;exercicio5.md
 14_Terminal_IO;exercicio6.md
 14_Terminal_IO;exercicio7.md
+14_Terminal_IO;exercicio8.md
 14_Terminal_IO;final_interface.png
 14_Terminal_IO;formatacao_terminal_printf.png
 14_Terminal_IO;formatacao_terminal_printf2.png
@@ -318,6 +319,7 @@ modulo;arquivo
 14_Terminal_IO;gabarito5.md
 14_Terminal_IO;gabarito6.md
 14_Terminal_IO;gabarito7.md
+14_Terminal_IO;gabarito8.md
 14_Terminal_IO;integracao.png
 14_Terminal_IO;integracao2.png
 14_Terminal_IO;integracao3.png
@@ -337,6 +339,7 @@ modulo;arquivo
 14_Terminal_IO;progresso_runtime.gif
 14_Terminal_IO;reset_terminal.gif
 14_Terminal_IO;terminal_attr.png
+14_Terminal_IO;terminal_attr2.png
 14_Terminal_IO;terminal_canonico.gif
 14_Terminal_IO;terminal_canonico2.gif
 14_Terminal_IO;terminal_ccoding.png
@@ -355,10 +358,15 @@ modulo;arquivo
 14_Terminal_IO;tetris.gif
 14_Terminal_IO;tetris.png
 14_Terminal_IO;tetris10.gif
+14_Terminal_IO;tetris10.png
 14_Terminal_IO;tetris11.gif
 14_Terminal_IO;tetris12.gif
 14_Terminal_IO;tetris13.gif
 14_Terminal_IO;tetris14.gif
+14_Terminal_IO;tetris15.gif
+14_Terminal_IO;tetris16.gif
+14_Terminal_IO;tetris17.gif
+14_Terminal_IO;tetris18.gif
 14_Terminal_IO;tetris2.gif
 14_Terminal_IO;tetris2.png
 14_Terminal_IO;tetris3.gif
@@ -373,6 +381,7 @@ modulo;arquivo
 14_Terminal_IO;tetris8.gif
 14_Terminal_IO;tetris8.png
 14_Terminal_IO;tetris9.gif
+14_Terminal_IO;tetris9.png
 14_Terminal_IO;tetris_rotacao_matriz.gif
 14_Terminal_IO;unicode_ascii_utf8.png
 14_Terminal_IO;unicode_ascii_utf8_2.png
