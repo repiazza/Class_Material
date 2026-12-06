@@ -53,3 +53,5 @@ Cada linha identifica uma oportunidade pela ficha de origem, sem atribuição de
 **Histórico de encaminhamentos.** O registro v1.0 acima retrata a deliberação à época de sua abertura. Posteriormente o responsável selecionou V14-004, com a prévia documentada na PR #58, e V14-003, com roteiro na PR #60 e referência experimental na PR #61. As autorizações permanecem restritas aos respectivos artefatos e não estabelecem homologação editorial geral.
 
 **Deliberação desta atualização.** V14-006 a V14-009 permanecem PROPOSTO. Relações e escolhas aguardam revisão humana. Nenhum dos novos candidatos tem encaminhamento autorizado para roteiro, montagem ou produção.
+
+**Evidências de V14-008.** As versões revisadas de [tetris8.gif](../../14_Terminal_IO/tetris8.gif) e [tetris3.gif](../../14_Terminal_IO/tetris3.gif) distinguem a posição candidata da efetiva e mostram o deslocamento de uma coluna por vez. A hipótese do rastro permanece uma proposta de exposição. O estado editorial do candidato foi preservado.

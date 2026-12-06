@@ -688,3 +688,9 @@ Fontes: checkout `725b9f4`; hashes abaixo. Evidência é o original identificado
 - **Fonte:** [tetris5.png na revisão auditada](https://github.com/repiazza/Class_Material/blob/b3fcb71/14_Terminal_IO/tetris5.png). A legenda refere movimento por coordenadas, mas a comparação visual mostra orientações diferentes. [tetris4.gif na revisão auditada](https://github.com/repiazza/Class_Material/blob/b3fcb71/14_Terminal_IO/tetris4.gif) ilustra retorno em Y de 4 para 2 em um só quadro.
 - **Impacto e encaminhamento:** usar tetris3.gif para demonstrar deslocamentos unitários sem rotação. Encaminhar à autoria a explicitação dos dois tipos de transformação e do salto ilustrativo.
 - **Implementação validada:** tetris5.png preserva a orientação na translação e tetris4.gif usa sete estados com deltas unitários. Publicação sujeita à revisão da PR.
+
+### C14-P-009 — P — APROVADA
+
+- **Fonte:** revisão `3581057` do capítulo 14, com prioridade para as seis mídias adicionadas após o Exercício 8.
+- **Evidência:** há descontinuidade de ocupação, cores e posições em sequências de movimento, redesenho, consolidação e remoção. As prévias de etapas futuras misturam regras do exercício vigente com controles e indicadores ainda indefinidos.
+- **Implementação validada:** `tetris3.gif`, `tetris7.png`, `tetris8.gif`, `tetris14.gif`, `tetris15.gif`, `tetris16.gif`, `tetris17.gif`, `tetris18.gif`, `tetris9.png` e `tetris10.png` foram ajustados. A verificação decodificou os 44 quadros modificados. A remoção de linhas, a pontuação, o nível e a pausa aparecem como exemplos posteriores ao Exercício 8. Publicação sujeita à revisão da PR.
