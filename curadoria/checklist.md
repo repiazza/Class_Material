@@ -639,17 +639,17 @@ Fontes: checkout `725b9f4`; hashes abaixo. Evidência é o original identificado
 
 ## Capítulo 14 — ocorrências encaminhadas durante a preparação editorial
 
-### C14-P-001 — P — PENDENTE
+### C14-P-001 — P — APROVADA
 
-- **Arquivo:** [cursor_restore.png](../14_Terminal_IO/cursor_restore.png). Ressalva registrada na ficha correspondente do catálogo.
-- **Evidência:** na seção de demonstração, a seta marca a posição ao lado de “Início...”. O trecho em C emite uma quebra de linha antes da sequência de salvamento. O mesmo descompasso aparece na vista integral do [painel espacial](../14_Terminal_IO/evidencias_mapa_espacial/painel-3.jpg).
-- **Impacto e encaminhamento:** a imagem pode servir para discutir salvamento e restauração com ressalva, mas os quadros não devem ser exibidos como traço literal do trecho. Encaminhar à autoria pedagógica a decisão sobre alinhar o ponto indicado ao código. Sem autorização de implementação.
+- **Arquivo:** [cursor_restore.png](../14_Terminal_IO/cursor_restore.png). Versão anterior à correção.
+- **Evidência:** na seção de demonstração, a seta marca a posição ao lado de “Início...”. O trecho em C emite uma quebra de linha antes da sequência de salvamento. O mesmo descompasso aparece na vista integral do [painel espacial histórico](https://github.com/repiazza/Class_Material/blob/28be3de/14_Terminal_IO/evidencias_mapa_espacial/painel-3.jpg).
+- **Impacto e encaminhamento:** a imagem pode servir para discutir salvamento e restauração com ressalva, mas os quadros não devem ser exibidos como traço literal do trecho. Implementação autorizada e validada. A seta foi substituída pela posição explícita do cursor na segunda linha, e a sobrescrita preserva seu sufixo.
 
-### C14-P-002 — P — PENDENTE
+### C14-P-002 — P — APROVADA
 
-- **Arquivo:** [unicode_ascii_utf8.png](../14_Terminal_IO/unicode_ascii_utf8.png). Ressalva registrada na ficha correspondente do catálogo.
+- **Arquivo:** [unicode_ascii_utf8.png](../14_Terminal_IO/unicode_ascii_utf8.png). Versão anterior à correção.
 - **Evidência:** a saída ilustrada indica seis bytes para “lição”. Em UTF-8, l, i e o ocupam um byte cada; ç e ã, dois cada. A ficha de unicode_ascii_utf8_2.png sustenta o total de sete.
-- **Impacto e encaminhamento:** V14-005 usa o exemplo que documenta sete bytes. Encaminhar à autoria pedagógica eventual correção localizada do valor ilustrado. Sem autorização de implementação.
+- **Impacto e encaminhamento:** V14-005 usa o exemplo que documenta sete bytes. Implementação autorizada e validada. A tabela e a saída agora mostram os sete bytes.
 
 ## Capítulo 14 — Projeto Tetris
 
@@ -694,3 +694,18 @@ Fontes: checkout `725b9f4`; hashes abaixo. Evidência é o original identificado
 - **Fonte:** revisão `3581057` do capítulo 14, com prioridade para as seis mídias adicionadas após o Exercício 8.
 - **Evidência:** há descontinuidade de ocupação, cores e posições em sequências de movimento, redesenho, consolidação e remoção. As prévias de etapas futuras misturam regras do exercício vigente com controles e indicadores ainda indefinidos.
 - **Implementação validada:** `tetris3.gif`, `tetris7.png`, `tetris8.gif`, `tetris14.gif`, `tetris15.gif`, `tetris16.gif`, `tetris17.gif`, `tetris18.gif`, `tetris9.png` e `tetris10.png` foram ajustados. A verificação decodificou os 44 quadros modificados. A remoção de linhas, a pontuação, o nível e a pausa aparecem como exemplos posteriores ao Exercício 8. Publicação sujeita à revisão da PR.
+
+
+### C14-P-010 — P — APROVADA
+
+- **Escopo da deliberação:** A01–A05, A07–A14, A16–A17, A19–A20 do laudo na base `28be3de`. A16 abrange dois GIFs. As ocorrências A04 e A19 correspondem também a C14-P-001 e C14-P-002.
+- **Implementação:** código, estado de saída e cursor foram alinhados nas demonstrações. A entrada canônica explicita a liberação da linha e o consumo sucessivo dos bytes. As molduras usam cadeias UTF-8. O título da composição foi recomposto e a demonstração de coordenadas identifica as duas colunas físicas. Nos dois GIFs de promoção, a peça I ocupa a segunda linha interna de NEXT.
+- **Rastreabilidade:** a versão corrente do mapa atualiza os hashes de três mídias. Os recortes de primitivas e da tabela Unicode usados por V14-004 são idênticos em pixels aos históricos. O painel espacial anterior permanece evidência histórica. Publicação sujeita à revisão da PR.
+
+### C14-P-011 — P — APROVADA — PRESERVAÇÃO
+
+- **Ocorrência A15:** [tetris.png](../14_Terminal_IO/tetris.png). A visão de projeto usa intencionalmente a pausa e o placar como funcionalidades futuras.
+
+### C14-P-012 — P — PENDENTE
+
+- **Ocorrência A18:** [tetris8.png](../14_Terminal_IO/tetris8.png). A decisão entre visão conceitual e representação do Exercício 8 foi adiada.

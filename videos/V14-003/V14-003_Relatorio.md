@@ -15,7 +15,7 @@ Piper, voz pt_BR-faber-medium, sintetizou localmente as 14 frases literais, com 
 | C03 · atualização localizada e moldura | 30–50 s | 28,17–43,80 s |
 | C04 · recuperação | 50–63 s | 43,80–54,30 s |
 
-Foram usados quatro quadros estáticos do GIF em ordem, separados pelas vistas da grade e das regiões, sem reproduzir a cadência original da animação. O [mapa espacial v0.3](../../14_Terminal_IO/14_Mapa_Espacial.json) acrescenta somente a região da grade do RPG. O [recorte projetado](evidencias/projecao-grade-rpg.jpg) conserva títulos, eixos, dimensões e legenda. A fala usa o esquema para localizar os campos, com o GIF como representação de estados simulados. O esquema e o GIF não são apresentados como execução do mesmo layout.
+Foram usados quatro quadros estáticos do GIF em ordem, separados pelas vistas da grade e das regiões, sem reproduzir a cadência original da animação. O [mapa espacial v0.3](https://github.com/repiazza/Class_Material/blob/0960134/14_Terminal_IO/14_Mapa_Espacial.json) acrescenta somente a região da grade do RPG. O [recorte projetado](evidencias/projecao-grade-rpg.jpg) conserva títulos, eixos, dimensões e legenda. A fala usa o esquema para localizar os campos, com o GIF como representação de estados simulados. O esquema e o GIF não são apresentados como execução do mesmo layout.
 
 ## Validação e reprodução
 
