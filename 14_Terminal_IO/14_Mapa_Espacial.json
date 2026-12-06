@@ -1,6 +1,6 @@
 {
   "schema": "mapa_espacial_capitulo",
-  "versao": "0.3",
+  "versao": "0.4",
   "capitulo": "14_Terminal_IO",
   "fonte_semantica": "14_Catalogo_Semantico.docx",
   "sistema_coordenadas": "[x0,y0,x1,y1] normalizado entre 0 e 1, origem no canto superior esquerdo",
@@ -126,7 +126,7 @@
         1536,
         1024
       ],
-      "sha256": "553758a740836c1730b0e0656077b8a9293fde44dcc73581426ea5ff895314d4",
+      "sha256": "e513d7ec28328ceef5042861eb877a88e88928a5a6eb330b19f76ffaaf5dace3",
       "regioes": [
         {
           "id": "integral",
@@ -148,7 +148,7 @@
         1536,
         1024
       ],
-      "sha256": "ebdc273007228282ae8dd45646bef3343afb883eeaae55fcb2a282d1881eadb6",
+      "sha256": "bd6cd835e4015bb6491618bea3b30be9642d1e45a17ee378ef9afd918afa116b",
       "regioes": [
         {
           "id": "elementos_basicos",
@@ -170,7 +170,7 @@
         1536,
         1024
       ],
-      "sha256": "23325f95fb4154f93840efe4a7c3e73aec835b263ff732236ccfb060aad9a84b",
+      "sha256": "727c34ccf425f72eeb343d074c642331859dcec3450bf15dc8a84c7014c8b149",
       "regioes": [
         {
           "id": "tabela_box_drawing",
