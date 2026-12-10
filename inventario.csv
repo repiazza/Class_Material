@@ -298,6 +298,7 @@ modulo;arquivo
 14_Terminal_IO;controle_caracteres.gif
 14_Terminal_IO;controle_caracteres2.gif
 14_Terminal_IO;cores3.png
+14_Terminal_IO;correcao9.md
 14_Terminal_IO;cursor_restore.png
 14_Terminal_IO;cursor_visibility.png
 14_Terminal_IO;encoding_lang_locale.png
@@ -309,6 +310,7 @@ modulo;arquivo
 14_Terminal_IO;exercicio6.md
 14_Terminal_IO;exercicio7.md
 14_Terminal_IO;exercicio8.md
+14_Terminal_IO;exercicio9.md
 14_Terminal_IO;final_interface.png
 14_Terminal_IO;formatacao_terminal_printf.png
 14_Terminal_IO;formatacao_terminal_printf2.png
@@ -320,6 +322,7 @@ modulo;arquivo
 14_Terminal_IO;gabarito6.md
 14_Terminal_IO;gabarito7.md
 14_Terminal_IO;gabarito8.md
+14_Terminal_IO;gabarito9.md
 14_Terminal_IO;integracao.png
 14_Terminal_IO;integracao2.png
 14_Terminal_IO;integracao3.png
@@ -386,3 +389,5 @@ modulo;arquivo
 14_Terminal_IO;unicode_ascii_utf8.png
 14_Terminal_IO;unicode_ascii_utf8_2.png
 14_Terminal_IO;unicode_framing.png
+15_Fundamentos_de_C;especificacao_midia.md
+15_Fundamentos_de_C;roadmap.md
