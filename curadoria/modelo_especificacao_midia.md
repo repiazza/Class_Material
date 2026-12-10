@@ -1,8 +1,8 @@
 # Modelo de especificação pedagógica de mídias
 
 **Destino:** `curadoria/modelo_especificacao_midia.md`  
-**Versão:** 0.1  
-**Estado:** proposta para piloto e homologação humana.  
+**Versão:** 0.2  
+**Estado:** proposta revisada após os pacotes 01 e 02, sujeita à homologação humana.  
 **Referências:** `AGENTS.md`, `curadoria/contrato_criacao_midia.md`.
 
 ## 1. Finalidade
@@ -12,6 +12,8 @@ Padronizar a elaboração das especificações pedagógicas que orientam a produ
 A especificação deve permitir que um produtor sem acesso às conversas de planejamento compreenda o que ensinar, o que demonstrar, o que preservar e como verificar o resultado. Não é um roteiro de vídeo, catálogo semântico, mapa espacial ou autorização de execução.
 
 **Princípio:** especificar rigorosamente o significado e os acontecimentos indispensáveis; delegar as decisões gráficas e técnicas que não alterem esse significado.
+
+Especificar não apenas as informações que devem aparecer, mas também o que a representação deve tornar perceptível ao aluno. Preservar espaço para soluções gráficas inventivas, sem confundir identidade visual com composição obrigatória.
 
 ## 2. Responsabilidades e precedência
 
@@ -33,8 +35,10 @@ Não repetir integralmente regras do contrato nas fichas. Declarar somente parti
 2. Conferir roadmap, inventário, materiais relacionados, vocabulário e catálogo, quando disponível. Distinguir cobertura comprovada de inferência; ausência de catálogo não impede especificação inaugural.
 3. Dividir a progressão em pacotes pedagogicamente coerentes. Preservar IDs e recortes homologados; não renumerar por conveniência.
 4. Especificar cada mídia como unidade didática com objetivo observável. Definir o exemplo, as relações e os estados necessários antes de decidir a apresentação.
-5. Verificar continuidade entre fichas, ausência de antecipação indevida e coerência de código, valores e resultados.
+5. Verificar continuidade entre fichas, ausência de antecipação indevida e coerência de código, valores e resultados. Considerar a contribuição de cada mídia para o pacote e a conexão com os conhecimentos já apresentados nos pacotes anteriores.
 6. Submeter o documento à revisão pedagógica. Identificar lacunas impeditivas e decisões ainda pendentes. A aprovação documental não equivale à aprovação das mídias nem autoriza produção por si só.
+
+Na concepção, considerar quais relações, mecanismos ou transformações se beneficiam de representação gráfica e quais informações exigem texto. Quando pertinente, prever uma oportunidade para o aluno antecipar um resultado e confrontá-lo com a demonstração. Não impor essas estratégias quando não contribuírem para o objetivo.
 
 ## 4. Estrutura do documento de capítulo
 
@@ -104,8 +108,13 @@ Entradas, resultados esperados e natureza da evidência, quando pertinentes.]
 [Organização pretendida, regiões independentes, relações entre regiões e
 referências específicas, quando necessárias.]
 
+**Intenção visual e semântica gráfica**
+[O que a representação deve tornar perceptível; significado dos recursos
+visuais relevantes quando necessário para evitar ambiguidades.]
+
 **Sequência de estados (GIF)**
-[Tabela de estados didáticos; omitir para PNG.]
+[Tabela de estados didáticos, incluindo decisões e transformações intermediárias
+indispensáveis; omitir para PNG.]
 
 **Restrições conceituais**
 [Interpretações incorretas a evitar e limites do modelo demonstrado.]
@@ -128,6 +137,7 @@ referências específicas, quando necessárias.]
 | Objetivo, pré-requisitos, conteúdo obrigatório | Todas; indicar ausência de pré-requisitos quando pertinente. |
 | Demonstração e evidência | Todas; código somente quando necessário. |
 | Composição e regiões recortáveis | Todas; não impor dois painéis universalmente. |
+| Intenção visual e semântica gráfica | Explicitar quando acrescentar informação necessária à composição ou evitar ambiguidade; pode integrar a própria descrição da composição. |
 | Sequência de estados | Obrigatória para GIF; dispensada para PNG. |
 | Restrições conceituais | Quando houver risco relevante de interpretação incorreta. |
 | Liberdade e critérios de aceitação | Todas. |
@@ -150,6 +160,19 @@ Distinguir resultado esperado de resultado efetivamente verificado. A especifica
 
 Declarar separadamente os elementos estacionários, transições indispensáveis e significado do reinício. Estados didáticos não equivalem necessariamente a quadros físicos. Delegar a quantidade de quadros intermediários e tempos não essenciais ao contrato. Quando um destaque indicar execução, esclarecer se o estado representa antes ou depois do efeito. Não antecipar resultados.
 
+Identificar decisões ou transformações cuja compreensão depende de um estado intermediário. Especificar, quando indispensável, o que o aluno precisa observar antes da revelação do efeito, distinguindo condição, decisão e resultado. Não estabelecer número fixo de estados nem inventar ordem temporal não garantida. Se a animação mostrar uma decomposição conceitual ou uma ordem possível, identificar sua natureza.
+
+### 5.4. Intenção visual e semântica gráfica
+
+A ficha deve orientar a compreensão, não prescrever uma decoração. Quando relevante, identificar:
+
+- A relação ou mecanismo que deve tornar-se perceptível (por exemplo, identidade de um objeto, transferência de valor, agrupamento ou dependência).
+- O significado de setas, conectores, cores e destaques cuja interpretação possa alterar o entendimento: estrutura, fluxo garantido, possibilidade, mudança de estado ou associação.
+- A distinção entre representação abstrata, evidência observada e hipótese ilustrativa.
+- A oportunidade de comparação ou antecipação de resultado, quando contribuir para a aprendizagem.
+
+Delegar ao produtor as escolhas de leiaute, diagramas, tipografia e demais recursos que não alterem o significado especificado. Não exigir um diagrama, legenda ou estado adicional apenas para cumprir o modelo. A clareza da semântica deve ser verificável no material final; uma legenda é necessária somente quando o contexto não for suficiente.
+
 ## 6. Exemplos ilustrativos de preenchimento
 
 Os exemplos abaixo são fictícios e não integram o inventário nem autorizam produção. Seus IDs são apenas demonstrativos.
@@ -168,6 +191,8 @@ Os exemplos abaixo são fictícios e não integram o inventário nem autorizam p
 **Demonstração e evidência:** fragmentos de expressões C, não programas completos; resultados esperados a conferir em contexto de teste válido. Não representar os agrupamentos como ordem temporal obrigatória de avaliação dos operandos.
 
 **Composição visual:** duas regiões completas lado a lado, cada uma com expressão, agrupamento e resultado. Preservar a comparação integral e permitir recorte individual.
+
+**Intenção visual e semântica gráfica:** tornar perceptível quais operandos pertencem a cada operador. Se forem usadas árvores, seus ramos representam relações de agrupamento, não sequência temporal. A forma gráfica concreta permanece delegada.
 
 **Liberdade de implementação:** cores, setas, caixas e tipografia dentro do contrato.
 
@@ -195,6 +220,8 @@ Valores esperados: 10 após inicialização e 20 após atribuição. Representa�
 
 **Composição visual:** código à esquerda, objeto e valor à direita. Manter código, painéis e posição do objeto fixos. As duas regiões devem ser recortáveis.
 
+**Intenção visual e semântica gráfica:** evidenciar a permanência do objeto e a mudança de seu valor. O destaque de uma instrução deve distinguir preparação para execução de efeito já observado. Eventuais setas de atribuição representam a alteração do valor no modelo, não uma microcronologia de operações internas.
+
 | Estado | Acontecimento | Destaque | Resultado visível |
 | --- | --- | --- | --- |
 | E01 | Antes da execução da definição | Nenhum | Nenhum valor atribuído visualmente ao objeto |
@@ -202,6 +229,8 @@ Valores esperados: 10 após inicialização e 20 após atribuição. Representa�
 | E03 | Antes da atribuição | Segunda linha, indicação de antes | Mesmo objeto, valor 10 |
 | E04 | Após atribuição | Segunda linha, indicação de depois | Mesmo objeto, valor 20 |
 | E05 | Síntese | Comparação dos dois acontecimentos | Inicialização e atribuição distinguidas, valor final 20 |
+
+O estado E03 é indispensável neste exemplo para contrastar o valor anterior com o efeito da atribuição; não constitui regra de quantidade de estados para outros GIFs.
 
 **Restrições conceituais:** não afirmar que a duração de armazenamento necessariamente começa na execução da declaração; não representar atribuição como criação de outro objeto. Reinício do GIF é reinício da demonstração, não nova instrução do programa.
 
@@ -223,6 +252,8 @@ Valores esperados: 10 após inicialização e 20 após atribuição. Representa�
 - [ ] Referências necessárias estão acessíveis ou possuem pendência registrada.
 - [ ] Não há conflitos impeditivos, placeholders ou decisões pedagógicas silenciosamente assumidas nos IDs liberados.
 - [ ] Exercícios e demais etapas fora do escopo permanecem apenas como referências.
+- [ ] Intenção visual, significado dos recursos gráficos relevantes e estados intermediários indispensáveis estão suficientemente definidos quando pertinentes.
+- [ ] A sequência integral do pacote possui contribuição pedagógica identificável e continuidade com os conhecimentos anteriores.
 
 ## 8. Revisão e retroalimentação
 
@@ -230,8 +261,10 @@ Preservar IDs e histórico. Quando a homologação detectar falha de objetivo, e
 
 Registrar evidência, causa, proposta e decisão conforme `curadoria/checklist.md` e `curadoria/protocolo_retroalimentacao.md`. Não regenerar mídias válidas nem alterar capítulos anteriores automaticamente. A revisão deste modelo não modifica especificações já homologadas sem decisão explícita.
 
+Aplicar os refinamentos às novas fichas. Para fichas vigentes, aproveitar as escolhas já delegadas e registrar propostas quando a melhoria exigir mudança de requisito pedagógico. Não exigir preenchimento retroativo de novos campos como condição automática de produção. Evitar duplicação de regras gerais e generalização de soluções particulares.
+
 ## 9. Uso operacional
 
 A especificação homologada é entrada do contrato, não autorização permanente. Uma solicitação de produção deve identificar capítulo, caminho da especificação vigente e IDs autorizados. O produtor segue `AGENTS.md` e `curadoria/contrato_criacao_midia.md`, entrega candidatos finais em PR e aguarda homologação humana. Não é necessário apresentar cada mídia no chat; a PR deve permitir inspeção dos arquivos reais.
 
-Este modelo não altera `AGENTS.md` nem o workflow do README por si só. Na adoção da arquitetura, conferir as referências ao nome definitivo `contrato_criacao_midia.md`, inclusive na proposta de integração contida no contrato, e aplicar a manutenção arquitetural prevista em `AGENTS.md` quando autorizada. A versão 0.1 permanece experimental até avaliação do piloto.
+Este modelo não altera `AGENTS.md` nem o workflow do README por si só. Na adoção da arquitetura, conferir as referências ao nome definitivo `contrato_criacao_midia.md`, inclusive na proposta de integração contida no contrato, e aplicar a manutenção arquitetural prevista em `AGENTS.md` quando autorizada. A versão 0.2 permanece experimental até decisão explícita de homologação.

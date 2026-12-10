@@ -1,8 +1,8 @@
 # Contrato — criação de mídias didáticas originais
 
 **Destino:** `curadoria/contrato_criacao_midia.md`  
-**Versão:** 0.2  
-**Estado:** proposta operacional para piloto e homologação humana.  
+**Versão:** 0.3  
+**Estado:** proposta operacional revisada após os pacotes 01 e 02, sujeita à homologação humana.  
 **Escopo:** produção de originais didáticos PNG e GIF orientada por especificações, em pacotes delimitados.
 
 ## 1. Finalidade
@@ -57,6 +57,8 @@ Cada mídia deve possuir, no mínimo:
 
 A especificação pode fornecer código literal ou delegar sua elaboração. Se fornecer código literal obrigatório, não alterar sua semântica sem autorização. Se delegar, escolher o menor exemplo correto que demonstre o objetivo. Não inventar objetivos adicionais para preencher espaço. A quantidade de quadros físicos pode diferir da quantidade de estados didáticos, desde que preserve todos os estados e a leitura.
 
+Interpretar a intenção visual da ficha conforme o modelo vigente. Quando a ficha anterior não explicitar a semântica gráfica ou estados intermediários, resolver escolhas delegadas sem modificar requisitos homologados; encaminhar ambiguidades conceituais relevantes para decisão humana.
+
 ## 5. Regras de composição visual
 
 ### CM-01 — Identidade e legibilidade
@@ -64,6 +66,8 @@ A especificação pode fornecer código literal ou delegar sua elaboração. Se 
 Adotar identidade coerente por capítulo e pacote. Usar o capítulo 14 (Terminal I/O) como referência inaugural de apresentação, não como gabarito de conteúdo nem como obrigação de copiar todos os seus estilos. Extrair o perfil visual efetivo antes do piloto. Preservar hierarquia, contraste, tipografia monoespaçada para código e terminal, alinhamentos e margens de segurança. Textos em português, salvo código, comandos, saídas e termos cuja forma original seja necessária.
 
 Proposta inicial para novas mídias: tela 16:9, preferencialmente 1920 × 1080, com dimensões constantes no pacote. Esta é uma escolha de partida a homologar no piloto, não uma medida constatada no acervo. Se a referência selecionada ou especificação exigir outra geometria, registrar e justificar. Não redimensionar originais antigos.
+
+Preservar a identidade sem cristalizar a composição: escolher a organização conforme a natureza do conceito, não por repetição mecânica do leiaute anterior. Não exigir novidade estética quando a composição existente for adequada.
 
 ### CM-02 — Regiões independentes e recortáveis
 
@@ -74,6 +78,12 @@ Manter limites reconhecíveis, títulos e legendas associados à região correta
 ### CM-03 — Fidelidade e economia gráfica
 
 Cada elemento deve contribuir para o objetivo: destaque, moldura, seta, indicador ou legenda não é mero ornamento quando comunica estado ou relação. Não remover elementos pedagogicamente relevantes para simplificar a renderização. Evitar excesso de texto, efeitos decorativos, redundância e informações não previstas. Cor não deve ser o único meio de distinguir estados importantes.
+
+A semântica de setas, linhas, cores e destaques deve ser inequívoca no contexto: distinguir agrupamento, dependência, transferência, mudança de estado, ordem garantida e possibilidade ilustrativa. Usar legenda quando a interpretação não for evidente. Não representar relações estruturais como cronologia garantida. Conferir contraste também de conectores, espaçamento e associação de rótulos aos elementos correspondentes.
+
+### CM-03A — Curadoria da representação didática
+
+Avaliar se diagramas, agrupamentos, comparações, modelos de estado ou outras representações podem tornar perceptível um mecanismo que o texto isolado apenas descreve. Preferir a alternativa que favoreça a compreensão, sem impor quantidade mínima de diagramas, redução artificial de texto ou variedade obrigatória de leiautes. Considerar a possibilidade de o aluno antecipar um resultado, localizar sua causa e conferir sua previsão. Preservar rigor e clareza; uma representação ilustrativa não deve ser confundida com evidência observada.
 
 ## 6. PNG e GIF
 
@@ -86,6 +96,8 @@ Usar PNG para conceitos estáticos, comparações, sínteses e estruturas. Entre
 Usar GIF quando mudança de estado, ordem de execução ou passagem do tempo constituir parte da explicação. Preservar dimensões, posição dos painéis, fontes, alinhamento e elementos estacionários em todos os quadros. Mover apenas o que representa mudança ou transição intencional. Garantir correspondência entre instrução destacada, estado representado e saída naquele instante; não antecipar efeitos.
 
 Cada estado didático deve permanecer visível tempo suficiente para leitura. Como ponto de partida, utilizar 2,5 segundos para estados discretos com texto curto; adaptar ao conteúdo e à especificação. Não impor duração fixa, número fixo de quadros ou duração de vídeo editorial. Transições rápidas podem complementar estados, mas não substituí-los. Conferir início, término e reinício do loop; quando o reinício representar retorno ao estado inicial, torná-lo inequívoco. Evitar cintilação, ghosting, deslocamentos involuntários e perda de contraste por quantização de cores.
+
+Explorar estados intermediários quando necessários para compreender uma decisão, transformação ou relação de causa e efeito. Distinguir estado anterior, decisão e efeito quando pertinente. Não inventar uma microcronologia de execução que a linguagem ou o modelo não garante; quando a sequência for apenas explicativa, deixar isso claro. Não indicar execução de uma operação que foi ignorada. A granularidade deve servir ao objetivo, não a uma contagem de quadros.
 
 ## 7. Correção técnica e pedagógica
 
@@ -104,6 +116,8 @@ Distinguir saída capturada de representação ilustrativa. Modelos de memória,
 ### CM-08 — Continuidade pedagógica
 
 Preservar a ordem do roadmap e os pré-requisitos. Cada mídia deve ser compreensível individualmente dentro de seu contexto e contribuir para a sequência. Não antecipar conteúdo reservado a etapas posteriores, salvo referência explicitamente autorizada. Conferir terminologia, exemplos e transições entre mídias adjacentes do pacote.
+
+Avaliar também a progressão integral do pacote e sua conexão com os pacotes anteriores homologados: identificar o conhecimento retomado, a contribuição própria de cada mídia e a preparação para o próximo conceito. Reutilizar exemplos quando favorecer a continuidade, sem exigir repetição artificial.
 
 ## 8. Implementação e reprodutibilidade
 
@@ -134,6 +148,11 @@ Checklist mínimo por mídia:
 - [ ] Regiões essenciais recortáveis sem perda conceitual.
 - [ ] Continuidade, legibilidade e ritmo conferidos.
 - [ ] Hash e evidências registrados; ressalvas explicitadas.
+- [ ] Semântica dos recursos gráficos e estados intermediários pertinentes conferidos.
+
+### CM-10A — Autoauditoria integrada do pacote
+
+Percorrer as mídias na ordem do roadmap, verificando CM-08 e avaliando criticamente a adequação das composições, o aproveitamento do espaço, a hierarquia visual e as oportunidades de representação previstas em CM-03A. Distinguir defeitos verificáveis de sugestões de evolução qualitativa. Registrar achados relevantes com evidência, sem exigir justificativas artificiais para cada decisão gráfica ordinária.
 
 ## 10. Entrega por pacote e integração Git
 
@@ -155,6 +174,7 @@ A descrição da PR deve conter:
 4. Ferramentas, comandos de reprodução e testes executados, resultados e limitações; indicar localização de evidências leves quando necessárias.
 5. Desvios da especificação, arquivos não entregues e decisões delegadas relevantes.
 6. Reconciliação documental, escopo do diff, commit, push e estado da PR.
+7. Síntese da autoauditoria integrada, correções efetuadas e propostas de evolução fundamentadas, quando houver.
 
 Estados operacionais propostos: `PROPOSTO`, `EM_PRODUCAO`, `AUTOAUDITADO_SEM_DEFEITOS_IDENTIFICADOS`, `AUTOAUDITADO_COM_RESSALVAS`, `BLOQUEADO`, `AGUARDANDO_HOMOLOGACAO`. Homologação e integração são decisões humanas separadas. Uma ressalva impeditiva não pode ser convertida em aprovação. Se houver entrega parcial, identificá-la explicitamente e não declarar pacote completo. Não criar registro persistente adicional por execução quando a PR e evidências existentes forem suficientes.
 
@@ -170,12 +190,15 @@ Classificar cada ocorrência pela origem antes de corrigir:
 | Defeito em componente reutilizável | Corrigir componente no escopo e revalidar mídias afetadas |
 | Divergência documental ou defeito de original aprovado | Aplicar `protocolo_retroalimentacao.md` e deliberação pertinente |
 | Preferência estética sem perda didática | Registrar como sugestão, não como erro objetivo |
+| Insuficiência recorrente na estrutura das fichas | Propor revisão do modelo de especificação |
 
 Registrar evidência, ID, causa, proposta e decisão conforme `curadoria/checklist.md`. Não alterar autonomamente o contrato, a especificação pedagógica ou originais homologados. Versionar refinamentos aprovados; aplicar ao próximo pacote e aos candidatos afetados quando autorizado. Não regenerar materiais válidos nem retroalimentar capítulos anteriores por padrão.
 
+Incorporar aprendizados generalizáveis somente quando acrescentarem valor às regras vigentes. Não converter soluções específicas ou preferências estéticas em obrigações universais; preservar a autonomia de implementação e evitar redundâncias.
+
 ## 12. Homologação do piloto
 
-Avaliar fidelidade pedagógica, qualidade visual, recortabilidade, correção técnica, reprodutibilidade, quantidade de intervenções humanas e retrabalho. Comparar pacotes sucessivos para verificar se refinamentos reduziram ocorrências recorrentes. A aprovação de uma mídia ou pacote não homologa automaticamente todo o contrato. A versão 0.2 permanece experimental até decisão explícita.
+Avaliar fidelidade pedagógica, qualidade visual, recortabilidade, correção técnica, reprodutibilidade, quantidade de intervenções humanas e retrabalho. Comparar pacotes sucessivos para verificar se refinamentos reduziram ocorrências recorrentes. A aprovação de uma mídia ou pacote não homologa automaticamente todo o contrato. A versão 0.3 permanece experimental até decisão explícita.
 
 ## 13. Integração ao AGENTS.md
 
