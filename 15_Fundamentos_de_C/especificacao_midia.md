@@ -3,8 +3,8 @@
 **Versão:** 0.1  
 **Estado:** PROPOSTO — revisão humana antes da produção.  
 **Roadmap:** `roadmap.md`, v0.1.  
-**Contrato:** `curadoria/contrato_criacao_midia.md`, v0.2.\
-**Modelo:** `curadoria/modelo_especificacao_midia.md`, v0.1.
+**Contrato:** `curadoria/contrato_criacao_midia.md`, v0.3.\
+**Modelo:** `curadoria/modelo_especificacao_midia.md`, v0.2.
 
 ## 1. Contexto pedagógico
 
