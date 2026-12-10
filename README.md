@@ -5,11 +5,15 @@ Acervo de materiais didáticos de programação e computação, organizado em m�
 <!-- reconciliacao:inicio arquitetura -->
 ## Visão geral da arquitetura
 
-As setas contínuas indicam dependências e fluxos de informação ou artefatos. As tracejadas indicam apoio à decisão ou retorno para correção localizada. A reconciliação física é independente da manutenção semântica, que usa o inventário e os originais para catalogação inaugural, atualização incremental e revisão deliberada. Os estados e as evidências constam nas seções abaixo.
+As setas contínuas indicam dependências e fluxos de informação ou artefatos. As tracejadas indicam apoio à decisão ou retorno para correção localizada. A reconciliação física é independente da manutenção semântica, que usa o inventário e os originais para catalogação inaugural, atualização incremental e revisão deliberada. A criação experimental recebe uma especificação pedagógica e publica candidatos autoauditados em PR. O inventário pode refletir os candidatos no branch de revisão. A incorporação ao acervo principal depende de homologação e integração humanas. Os estados e as evidências constam nas seções abaixo.
 
 ```mermaid
 %%{init: {"htmlLabels": false, "markdownAutoWrap": false, "flowchart": {"htmlLabels": false, "wrappingWidth": 240}}}%%
 flowchart TD
+    P["Criação<br/>experimental de<br/>mídias"]
+    S["Especificação<br/>pedagógica"]
+    M["Mídias candidatas<br/>autoauditadas"]
+    D["Homologação humana<br/>das mídias"]
     A["Acervo original"]
     K["Manutenção<br/>semântica do acervo"]
     B["Catálogos e<br/>vocabulário"]
@@ -25,6 +29,10 @@ flowchart TD
     V["Revisão audiovisual<br/>e homologação<br/>humana"]
     R["Retroalimentação de<br/>inconsistências"]
     Q["Reconciliação<br/>física: inventário<br/>e README"]
+    S --> P
+    P --> M
+    M --> Q
+    M --> D
     A --> Q
     A --> K
     Q --> K
@@ -42,10 +50,18 @@ flowchart TD
     H --> V
     T --> V
     V --> R
+    A -.-> P
+    D -.-> A
+    D -.-> R
+    R -.-> P
     I -.-> J
     R -.-> K
     R -.-> F
     R -.-> G
+    click P "https://github.com/repiazza/Class_Material/blob/main/curadoria/contrato_criacao_midia.md" "Consultar fonte"
+    click S "https://github.com/repiazza/Class_Material/blob/main/15_Fundamentos_de_C/especificacao_midia.md" "Consultar fonte"
+    click M "https://github.com/repiazza/Class_Material/blob/main/curadoria/contrato_criacao_midia.md" "Consultar fonte"
+    click D "https://github.com/repiazza/Class_Material/blob/main/AGENTS.md" "Consultar fonte"
     click A "https://github.com/repiazza/Class_Material/blob/main/inventario.csv" "Consultar fonte"
     click K "https://github.com/repiazza/Class_Material/blob/main/curadoria/protocolo_catalogacao_semantica.md" "Consultar fonte"
     click B "https://github.com/repiazza/Class_Material/blob/main/curadoria/vocabulario_controlado.md" "Consultar fonte"
@@ -164,13 +180,13 @@ Diretórios de capítulos são descobertos na raiz. A identificação abaixo usa
 | [12_Organizacao_Computadores](12_Organizacao_Computadores/) | Organização de Computadores | 18 | [12_Catalogo_Semantico.docx](12_Organizacao_Computadores/12_Catalogo_Semantico.docx) |
 | [13_Compilacao_Makefile](13_Compilacao_Makefile/) | Compilação e Makefile | 25 | [13_Catalogo_Semantico.docx](13_Compilacao_Makefile/13_Catalogo_Semantico.docx) |
 | [14_Terminal_IO](14_Terminal_IO/) | Terminal I/O | 99 | [14_Catalogo_Semantico.docx](14_Terminal_IO/14_Catalogo_Semantico.docx) |
-| [15_Fundamentos_de_C](15_Fundamentos_de_C/) | Fundamentos de C | 2 | Sem catálogo canônico |
+| [15_Fundamentos_de_C](15_Fundamentos_de_C/) | Fundamentos de C | 12 | Sem catálogo canônico |
 <!-- reconciliacao:fim organizacao -->
 
 <!-- reconciliacao:inicio inventario -->
 ## Localização dos materiais
 
-O [inventario.csv](inventario.csv) contém **392 entradas** em **15 capítulos**: **378 materiais didáticos** e **14 catálogos canônicos**. O contrato é `modulo;arquivo`; combine `modulo/arquivo` para localizar o arquivo a partir da raiz. A ordenação é estável por capítulo e caminho relativo do arquivo, preservando grafia e caixa.
+O [inventario.csv](inventario.csv) contém **402 entradas** em **15 capítulos**: **388 materiais didáticos** e **14 catálogos canônicos**. O contrato é `modulo;arquivo`; combine `modulo/arquivo` para localizar o arquivo a partir da raiz. A ordenação é estável por capítulo e caminho relativo do arquivo, preservando grafia e caixa.
 
 São elegíveis materiais PNG, JPG/JPEG, GIF, Markdown, fontes C, headers e pacotes ZIP nas áreas de materiais dos capítulos, além de `NN_Catalogo_Semantico.docx` canônico. O ZIP é uma entrada física, sem promover membros internos. A existência física não depende de homologação semântica.
 
