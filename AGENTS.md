@@ -1,5 +1,29 @@
 # Regras operacionais de curadoria
 
+## Geração autônoma de mídias didáticas originais
+
+A criação de mídias originais é uma atividade anterior à catalogação semântica. O responsável humano define a progressão e os objetivos pedagógicos; o agente materializa as demonstrações especificadas, verifica os resultados e publica candidatos para homologação. Siga `curadoria/contrato_criacao_midia.md`.
+
+### Fontes e responsabilidades
+
+- O `roadmap.md` do capítulo estabelece progressão, IDs, formatos e recortes de produção; o `especificacao_midia.md` estabelece objetivos, conteúdo obrigatório, demonstrações, estados didáticos, restrições e critérios de aceitação.
+- `curadoria/modelo_especificacao_midia.md` define a estrutura das especificações, não conteúdo curricular. O contrato de criação define as obrigações operacionais. Referências visuais orientam apresentação, não fornecem conteúdo pedagógico adicional.
+- O agente responde pela interpretação operacional, implementação técnica, coerência gráfica, correção dos exemplos, reprodutibilidade, autoauditoria e entrega. Não redefine objetivos curriculares, progressão ou requisitos obrigatórios.
+
+### Autorização, execução e entrega
+
+A solicitação deve delimitar capítulo, especificação vigente e pacote ou IDs. A existência dos documentos não autoriza produção. Identifique as fontes pelos caminhos e revisões efetivos; se a especificação canônica do capítulo estiver inequivocamente identificada, não solicite confirmação redundante.
+
+1. Confira roadmap, especificação, inventário, materiais existentes, decisões pertinentes e colisões de caminhos. Consulte catálogo e vocabulário conforme o contrato; ausência de catálogo inaugural não impede criação autorizada.
+2. Inspecione as referências visuais reais, incluindo quadros dos GIFs, e estabeleça perfil gráfico coerente e regiões recortáveis.
+3. Produza exclusivamente os PNGs/GIFs autorizados, com autonomia nas escolhas técnicas e gráficas delegadas. Compile e execute exemplos quando aplicável; diferencie execução observada de representação ilustrativa.
+4. Autoaudite cada PNG e todos os quadros dos GIFs conforme o contrato, corrija defeitos próprios e revalide os resultados afetados. Registre evidências, limitações e condições de reprodução.
+5. Execute reconciliação documental e verificações aplicáveis. Realize commit, push e PR delimitada ao pacote, com candidatos acessíveis para inspeção humana e relatório previsto no contrato.
+
+Não solicite aprovação intermediária para escolhas ordinárias delegadas. Encaminhe ambiguidades pedagógicas relevantes, conflitos de fontes, impossibilidades de validação e riscos de integridade para deliberação. A autorização de produção inclui correção dos próprios candidatos e publicação em PR, não merge. Protótipos intermediários ficam fora do checkout. Candidatos finais podem ser versionados no branch autorizado antes da homologação; integração à main exige aprovação humana.
+
+Não produza automaticamente exercícios, gabaritos, outros pacotes, catálogos, mapas espaciais, roteiros ou vídeos. A reconciliação física permanece obrigatória e independente da catalogação. Preserve originais homologados; encaminhe divergências e refinamentos ao contrato, à especificação ou à implementação responsável, conforme o checklist e os protocolos pertinentes. Não regenere capítulos anteriores por padrão. A capacidade permanece experimental até homologação explícita; publicação de PR não demonstra homologação do processo.
+
 ## Inventário e catálogos semânticos
 
 - Em tarefas que envolvam um ou mais capítulos, respeite as exceções de consulta do protocolo da atividade. Quando a atividade prevê consulta ao inventário, confronte as entradas de `inventario.csv` com os arquivos elegíveis efetivamente presentes nos capítulos do escopo. Registre arquivos ausentes, materiais ainda sem entrada e outras inconsistências encontradas. Preserve o separador `;` e as colunas `modulo` e `arquivo`; não acrescente campos, substitua identificadores estáveis ou descarte metadados existentes sem autorização para mudar o contrato.
@@ -115,30 +139,30 @@ Quando solicitado a desenvolver um roteiro individual para um candidato `VNN-XXX
 ## Inspeção e evidências
 
 - Inspecione o conteúdo real dos materiais. A existência de um arquivo não prova sua correção.
-- Em auditorias visuais ou tarefas que exijam confirmação direta, examine PNGs e quadros suficientes dos GIFs para compreender sua evolução; registre limites de inspeção. A consulta ao catálogo, por si só, não constitui validação visual.
+- Em auditorias visuais ou tarefas que exijam confirmação direta, examine PNGs e quadros suficientes dos GIFs para compreender sua evolução; registre limites de inspeção. A consulta ao catálogo, por si só, não constitui validação visual. Na criação autônoma de mídias, aplique a exigência específica de inspeção de todos os quadros dos candidatos GIF.
 - Distinga erros objetivos de escolhas pedagógicas, hipóteses e sugestões. Fundamente recomendações em evidências verificáveis.
 - Não recomende remoções apenas por semelhança ou repetição de assunto; avalie a contribuição pedagógica.
 - Preserve o propósito didático dos exercícios. Não presuma que a numeração de arquivos ou módulos estabelece uma sequência pedagógica obrigatória.
 
 ## Deliberação e autorização humana
 
-- Registre propostas de alteração dos materiais didáticos e da documentação de curadoria em `curadoria/checklist.md`, com identificadores estáveis e estado APROVADA, REJEITADA, PENDENTE ou APROVADA — PRESERVAÇÃO. Candidatos editoriais pertencem aos respectivos dossiês e seguem os estados definidos em `curadoria/protocolo_roteirizacao.md`.
+- Registre propostas de alteração dos materiais didáticos e da documentação de curadoria em `curadoria/checklist.md`, com identificadores estáveis e estado APROVADA, REJEITADA, PENDENTE ou APROVADA — PRESERVAÇÃO. Candidatos editoriais pertencem aos respectivos dossiês e seguem os estados definidos em `curadoria/protocolo_roteirizacao.md`. Na criação de mídias, a autorização explícita do pacote dispensa deliberação individual sobre cada candidato previsto; propostas de mudança de requisitos ou originais homologados continuam sujeitas ao checklist.
 - Ausência de manifestação significa PENDENTE. Preserve as justificativas humanas e não interprete rejeição como pedido de alternativa.
 - Aprovação conceitual não autoriza modificação de arquivos. Para intervenções fora da manutenção documental e semântica ordinária já autorizada neste arquivo, a implementação exige autorização textual explícita, identificando propostas e escopo permitido. Após essa autorização, execute autonomamente as operações técnicas e de publicação necessárias, sem pedir aprovação para cada comando.
 - Não execute propostas rejeitadas nem decisões pendentes reservadas à deliberação humana. Mantenha o escopo autorizado.
 
 ## Edição e validação
 
-- Preserve os originais até que sua substituição seja autorizada. Protótipos não aprovados devem ficar fora do checkout.
+- Preserve os originais até que sua substituição seja autorizada. Protótipos intermediários não aprovados devem ficar fora do checkout; candidatos finais da produção autorizada podem ser publicados em branch e PR para revisão humana.
 - Não modifique materiais fora do escopo e não amplie exercícios sem aprovação.
 - Verifique a correspondência entre exercício e gabarito e preserve os critérios de correção autorizados.
-- Para imagens, distinga validação técnica de validação visual. Não integre imagens cuja qualidade visual não tenha aprovação humana.
+- Para imagens e GIFs, distinga validação técnica, autoauditoria visual e homologação humana. Não integre à branch principal materiais cuja qualidade visual e pedagógica não tenha aprovação humana. A publicação de candidatos finais em PR autorizada não constitui integração nem homologação.
 - Arquivo disponível na máquina não significa arquivo acessível ao usuário. Não considere concluída a avaliação visual quando a entrega não permitir inspeção.
 - Confira alterações preexistentes antes de editar, preserve-as e diferencie-as do trabalho atual. Apresente mudanças e verificações realizadas.
 
 ## Integração Git
 
-Distinga e registre: (1) proposta aprovada; (2) execução autorizada; (3) alteração implementada; (4) alteração validada; (5) commit criado; (6) push realizado; (7) PR aberto; (8) PR integrado.
+Distinga e registre: (1) proposta aprovada; (2) execução autorizada; (3) alteração implementada; (4) alteração validada; (5) commit criado; (6) push realizado; (7) PR aberto; (8) PR integrado. Na criação de mídias, registre separadamente a autoauditoria dos candidatos e a homologação humana; a validação técnica anterior à PR não implica aprovação visual humana.
 
 - Dentro de um conjunto autorizado para implementação, crie commits coerentes, organize branches, realize push e abra PRs autonomamente. A autorização de implementação abrange essas operações, salvo restrição explícita do usuário.
 - A abertura de PR não autoriza merge. A revisão, aprovação, rejeição e decisão de integração pertencem ao responsável humano; não realize merge automaticamente.
@@ -182,7 +206,7 @@ A detecção de divergências em catálogos, materiais originais, mapas espaciai
 
 Valorize a autoauditoria espacial: margens de segurança, visões integrais pouco legíveis em 9:16 e fragmentos não impeditivos de painéis vizinhos são resultados aceitáveis quando preservam a integridade visual e conceitual. Não regenere recortes aprovados apenas para obter enquadramentos esteticamente mais justos.
 
-Quando a inspeção do original comprovar divergência **puramente descritiva**, apresente a correção documental mínima e sua evidência. Aplique a correção dentro de uma operação de manutenção ou revisão que a abranja, conforme **Manutenção coordenada do acervo** e **Integração Git**. Ambiguidades pedagógicas e alterações de PNGs/GIFs exigem deliberação específica.
+Quando a inspeção do original comprovar divergência **puramente descritiva**, apresente a correção documental mínima e sua evidência. Aplique a correção dentro de uma operação de manutenção ou revisão que a abranja, conforme **Manutenção coordenada do acervo** e **Integração Git**. Ambiguidades pedagógicas e alterações de PNGs/GIFs homologados exigem deliberação específica. Defeitos dos próprios candidatos ainda não homologados podem ser corrigidos dentro da autorização de produção, sem alterar requisitos pedagógicos.
 
 Após correção aprovada e integrada, revalide os derivados afetados; **não regenere automaticamente** mapas, dossiês, roteiros ou vídeos que permaneçam válidos. Mantenha registro e rastreabilidade no `curadoria/checklist.md`.
 
@@ -210,4 +234,3 @@ Não exigir confirmação de download para concluir a produção técnica quando
 ## Continuidade
 
 Consulte `curadoria/checklist.md` antes de agir. O registro não substitui autorização. A auditoria deve ocorrer por módulo, dentro do escopo solicitado, com resultados apresentados para deliberação humana. Não inicie alterações pedagógicas ou auditorias adicionais fora desse escopo.
-

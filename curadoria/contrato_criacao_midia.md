@@ -1,7 +1,7 @@
-# Curador de mídias didáticas
+# Contrato — criação de mídias didáticas originais
 
-**Destino:** `curadoria/curador_midia.md`  
-**Versão:** 0.1  
+**Destino:** `curadoria/contrato_criacao_midia.md`  
+**Versão:** 0.2  
 **Estado:** proposta operacional para piloto e homologação humana.  
 **Escopo:** produção de originais didáticos PNG e GIF orientada por especificações, em pacotes delimitados.
 
@@ -9,14 +9,15 @@
 
 Separar a concepção pedagógica da execução gráfica. O responsável pelo acervo define a progressão, os objetivos e as demonstrações indispensáveis; o agente produtor interpreta a especificação, implementa, verifica e publica um pacote em PR para homologação humana.
 
-O curador é um contrato operacional reutilizável, não uma fonte de conteúdo curricular, um catálogo semântico ou uma autorização permanente para gerar materiais. Sua existência não autoriza execução. O piloto destina-se a novos materiais; não implica migração ou revisão retroativa do acervo.
+Este contrato é reutilizável, não uma fonte de conteúdo curricular, um catálogo semântico ou uma autorização permanente para gerar materiais. Sua existência não autoriza execução. O piloto destina-se a novos materiais; não implica migração ou revisão retroativa do acervo.
 
 ## 2. Responsabilidades e fontes
 
 | Fonte | Autoridade | Limite |
 | --- | --- | --- |
 | `AGENTS.md` | Governança, autorização, Git e manutenção coordenada | Não substitui a especificação pedagógica |
-| Este curador | Produção, composição, validação e entrega de originais | Não escolhe conteúdos curriculares |
+| Este contrato | Produção, composição, validação e entrega de originais | Não escolhe conteúdos curriculares |
+| `curadoria/modelo_especificacao_midia.md` | Estrutura das especificações | Não fornece conteúdo curricular |
 | Roadmap do capítulo | Progressão, IDs, recortes e formatos | Não basta isoladamente para produzir uma demonstração ambígua |
 | Especificação de mídias do capítulo | Objetivo, conteúdo, sequência, requisitos e critérios de aceitação de cada mídia | Não autoriza outros pacotes |
 | Referências visuais selecionadas | Linguagem gráfica e qualidade de apresentação | Não fornecem conteúdo pedagógico novo |
@@ -149,7 +150,7 @@ Criar commit coerente, push e PR delimitada. Não exigir apresentação de cada 
 A descrição da PR deve conter:
 
 1. Capítulo, pacote, IDs previstos e efetivamente entregues; totais PNG/GIF.
-2. Revisão Git de base, versão do curador, caminho e revisão da especificação e referências visuais inspecionadas.
+2. Revisão Git de base, versão do contrato, caminho e revisão da especificação e referências visuais inspecionadas.
 3. Tabela por mídia: ID, caminho, formato, dimensões, hash, estados didáticos e quadros físicos/duração para GIF, situação das verificações e ressalvas.
 4. Ferramentas, comandos de reprodução e testes executados, resultados e limitações; indicar localização de evidências leves quando necessárias.
 5. Desvios da especificação, arquivos não entregues e decisões delegadas relevantes.
@@ -157,13 +158,13 @@ A descrição da PR deve conter:
 
 Estados operacionais propostos: `PROPOSTO`, `EM_PRODUCAO`, `AUTOAUDITADO_SEM_DEFEITOS_IDENTIFICADOS`, `AUTOAUDITADO_COM_RESSALVAS`, `BLOQUEADO`, `AGUARDANDO_HOMOLOGACAO`. Homologação e integração são decisões humanas separadas. Uma ressalva impeditiva não pode ser convertida em aprovação. Se houver entrega parcial, identificá-la explicitamente e não declarar pacote completo. Não criar registro persistente adicional por execução quando a PR e evidências existentes forem suficientes.
 
-## 11. Retroalimentação e evolução do curador
+## 11. Retroalimentação e evolução do contrato
 
 Classificar cada ocorrência pela origem antes de corrigir:
 
 | Origem | Encaminhamento |
 | --- | --- |
-| Regra geral ausente ou insuficiente | Propor revisão deste curador |
+| Regra geral ausente ou insuficiente | Propor revisão deste contrato |
 | Objetivo, exemplo ou estado didático ambíguo | Propor revisão da especificação |
 | Regra vigente não cumprida | Corrigir implementação e revalidar |
 | Defeito em componente reutilizável | Corrigir componente no escopo e revalidar mídias afetadas |
@@ -174,14 +175,10 @@ Registrar evidência, ID, causa, proposta e decisão conforme `curadoria/checkli
 
 ## 12. Homologação do piloto
 
-Avaliar fidelidade pedagógica, qualidade visual, recortabilidade, correção técnica, reprodutibilidade, quantidade de intervenções humanas e retrabalho. Comparar pacotes sucessivos para verificar se refinamentos reduziram ocorrências recorrentes. A aprovação de uma mídia ou pacote não homologa automaticamente todo o curador. A versão 0.1 permanece experimental até decisão explícita.
+Avaliar fidelidade pedagógica, qualidade visual, recortabilidade, correção técnica, reprodutibilidade, quantidade de intervenções humanas e retrabalho. Comparar pacotes sucessivos para verificar se refinamentos reduziram ocorrências recorrentes. A aprovação de uma mídia ou pacote não homologa automaticamente todo o contrato. A versão 0.2 permanece experimental até decisão explícita.
 
-## 13. Integração proposta ao AGENTS.md
+## 13. Integração ao AGENTS.md
 
-Esta seção é uma proposta de ajuste para deliberação e não modifica `AGENTS.md` por si só. Recomenda-se acrescentar a seção abaixo e esclarecer a regra existente sobre integração de imagens: candidatos finais podem ser publicados em branch/PR autorizada para inspeção; integração à main exige aprovação humana. Protótipos continuam fora do checkout.
+O `AGENTS.md` contextualiza esta responsabilidade na arquitetura global, estabelece seu acionamento, autonomia e limites. Este contrato detalha a execução; não duplica nem substitui a governança geral. A autorização explícita de um pacote permite publicar candidatos finais em branch e PR para revisão, mas não autoriza integração à main. Protótipos intermediários permanecem fora do checkout. A correção de defeitos dos próprios candidatos é parte da execução autorizada; mudanças de objetivos, requisitos pedagógicos ou originais homologados exigem deliberação específica.
 
-> ### Geração autônoma de mídias didáticas originais
->
-> Quando solicitada a produção de um pacote de PNGs/GIFs de um capítulo, siga `curadoria/curador_midia.md`. Utilize o roadmap e a especificação pedagógica explicitamente selecionados como fontes de conteúdo; referências visuais orientam somente apresentação. A autorização deve delimitar capítulo e IDs. Inspecione referências reais, produza e autoaudite os candidatos finais, valide código e execução quando aplicável, preserve a rastreabilidade e publique commit, push e PR no escopo autorizado, sem aprovação intermediária para decisões técnicas ordinárias. A PR deve disponibilizar os arquivos para inspeção humana e não constitui homologação. Não faça merge automático, não produza exercícios ou outros pacotes sem autorização e não altere originais homologados. Execute a reconciliação documental e as verificações Git previstas neste arquivo; catalogação e etapas audiovisuais seguem seus próprios contratos. Encaminhe divergências e propostas de refinamento pelo checklist e protocolo de retroalimentação. A existência do curador ou da especificação não autoriza iniciar produção.
-
-Na adoção do curador, conferir também a representação arquitetural do README e sua fonte em `ferramentas/reconciliar_documentacao.py`, conforme a regra vigente de manutenção da arquitetura. Não declarar a capacidade implementada ou homologada antes das evidências do piloto.
+Na adoção deste contrato, conferir a representação arquitetural do README e sua fonte em `ferramentas/reconciliar_documentacao.py`, conforme a regra vigente de manutenção da arquitetura. Representar a capacidade como experimental até evidência de execução e homologação humana. A atualização documental não autoriza iniciar produção.
