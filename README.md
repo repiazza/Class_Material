@@ -86,7 +86,7 @@ A existência de um protocolo não comprova implementação, demonstração ou h
 | Contrato | Versão declarada | Estado declarado na fonte |
 |---|---|---|
 | [Contrato — manutenção incremental dos catálogos semânticos](curadoria/contrato_catalogacao_incremental.md) | Não declarado no cabeçalho; consultar a fonte. | Implementado para candidatos DOCX. O agente publica alterações canônicas em PR no escopo de manutenção definido em AGENTS.md. |
-| [Contrato — criação de mídias didáticas originais](curadoria/contrato_criacao_midia.md) | 0.2 | proposta operacional para piloto e homologação humana. |
+| [Contrato — criação de mídias didáticas originais](curadoria/contrato_criacao_midia.md) | 0.3 | proposta operacional revisada após os pacotes 01 e 02, sujeita à homologação humana. |
 | [Contrato técnico de entrega de vídeo](curadoria/contrato_entrega_video.md) | Não declarado no cabeçalho; consultar a fonte. | proposta sujeita à homologação humana. |
 | [Protocolo de catalogação semântica autônoma](curadoria/protocolo_catalogacao_semantica.md) | `0.2.0` | Operação permanente no escopo autorizado por AGENTS.md, com entrega para revisão humana. |
 | [Protocolo de consolidação editorial](curadoria/protocolo_consolidacao_editorial.md) | `0.1.1` — distinção entre aceitação documental e homologação editorial | PROPOSTO — sujeito à revisão e homologação humana |
