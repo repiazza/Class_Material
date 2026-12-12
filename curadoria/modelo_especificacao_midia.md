@@ -1,8 +1,8 @@
 # Modelo de especificação pedagógica de mídias
 
 **Destino:** `curadoria/modelo_especificacao_midia.md`  
-**Versão:** 0.3\
-**Estado:** proposta de consolidação após os oito pacotes do capítulo 15, sujeita à homologação humana.\
+**Versão:** 0.3  
+**Estado:** proposta de consolidação após os oito pacotes do capítulo 15, sujeita à homologação humana.  
 **Referências:** `AGENTS.md`, `curadoria/contrato_criacao_midia.md`.
 
 ## 1. Finalidade
@@ -267,4 +267,4 @@ Aplicar os refinamentos às novas fichas. Para fichas vigentes, aproveitar as es
 
 A especificação homologada é entrada do contrato, não autorização permanente. Uma solicitação de produção deve identificar capítulo, caminho da especificação vigente e IDs autorizados. O produtor segue `AGENTS.md` e `curadoria/contrato_criacao_midia.md`, entrega candidatos finais em PR e aguarda homologação humana. Não é necessário apresentar cada mídia no chat; a PR deve permitir inspeção dos arquivos reais.
 
-Este modelo não altera `AGENTS.md` nem o workflow do README por si só. Na adoção da arquitetura, conferir as referências ao nome definitivo `contrato_criacao_midia.md`, inclusive na proposta de integração contida no contrato, e aplicar a manutenção arquitetural prevista em `AGENTS.md` quando autorizada. O modelo revisado permanece sujeito à homologação humana.
+Este modelo não altera `AGENTS.md` nem o workflow do README por si só. Na adoção da arquitetura, conferir as referências ao nome definitivo `contrato_criacao_midia.md`, inclusive na proposta de integração contida no contrato, e aplicar a manutenção arquitetural prevista em `AGENTS.md` quando autorizada. A vigência do modelo depende de homologação documental explícita. A aplicação da concepção delegada permanece experimental conforme a seção 12 de `curadoria/contrato_criacao_midia.md`, que distingue vigência documental de maturidade operacional.

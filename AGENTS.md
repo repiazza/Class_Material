@@ -8,7 +8,7 @@ A criação de mídias originais é uma atividade anterior à catalogação sem�
 
 - O `roadmap.md` do capítulo estabelece progressão, IDs, formatos e recortes de produção; o `especificacao_midia.md` estabelece objetivos, conteúdo obrigatório, demonstrações, estados didáticos, restrições e critérios de aceitação.
 - `curadoria/modelo_especificacao_midia.md` define a estrutura das especificações, não conteúdo curricular. O contrato de criação define as obrigações operacionais. Referências visuais orientam apresentação, não fornecem conteúdo pedagógico adicional.
-- O agente responde pela interpretação operacional, implementação técnica, coerência gráfica, correção dos exemplos, reprodutibilidade, autoauditoria e entrega. Não redefine objetivos curriculares, progressão ou requisitos obrigatórios.
+- O agente responde pela interpretação operacional, implementação técnica, coerência gráfica, correção dos exemplos, reprodutibilidade, autoauditoria e entrega. Durante a concepção expressamente solicitada, o agente pode propor objetivos, progressão e requisitos dentro do escopo curricular delimitado pelo responsável humano e submetê-los à homologação humana. Durante a produção, preserve os elementos da especificação homologada e solicite nova autorização para alterá-los. A autorização de execução cabe ao responsável humano.
 
 ### Autorização, execução e entrega
 
@@ -22,7 +22,7 @@ A solicitação de concepção deve delimitar capítulo e escopo curricular. A h
 
 Não solicite aprovação intermediária para escolhas ordinárias delegadas. Encaminhe ambiguidades pedagógicas relevantes, conflitos de fontes, impossibilidades de validação e riscos de integridade para deliberação. A autorização de produção inclui correção dos próprios candidatos e publicação em PR, não merge. Protótipos intermediários ficam fora do checkout. Candidatos finais podem ser versionados no branch autorizado antes da homologação; integração à main exige aprovação humana.
 
-Não produza automaticamente exercícios, gabaritos, outros pacotes, catálogos, mapas espaciais, roteiros ou vídeos. A reconciliação física permanece obrigatória e independente da catalogação. Preserve originais homologados; encaminhe divergências e refinamentos ao contrato, à especificação ou à implementação responsável, conforme o checklist e os protocolos pertinentes. Não regenere capítulos anteriores por padrão. A capacidade permanece experimental até homologação explícita; publicação de PR não demonstra homologação do processo.
+Não produza automaticamente exercícios, gabaritos, outros pacotes, catálogos, mapas espaciais, roteiros ou vídeos. A reconciliação física permanece obrigatória e independente da catalogação. Preserve originais homologados; encaminhe divergências e refinamentos ao contrato, à especificação ou à implementação responsável, conforme o checklist e os protocolos pertinentes. Não regenere capítulos anteriores por padrão. Para distinguir vigência documental e maturidade das capacidades operacionais, siga a seção 12 do contrato de criação de mídias.
 
 ## Inventário e catálogos semânticos
 

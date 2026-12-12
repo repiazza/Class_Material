@@ -1,8 +1,8 @@
 # Contrato — criação de mídias didáticas originais
 
 **Destino:** `curadoria/contrato_criacao_midia.md`  
-**Versão:** 0.4\
-**Estado:** proposta de consolidação após os oito pacotes do capítulo 15, sujeita à homologação humana.\
+**Versão:** 0.4  
+**Estado:** proposta de consolidação após os oito pacotes do capítulo 15, sujeita à homologação humana.  
 **Escopo:** produção de originais didáticos PNG e GIF orientada por especificações, em pacotes delimitados.
 
 ## 1. Finalidade
@@ -196,12 +196,16 @@ Registrar evidência, ID, causa, proposta e decisão conforme `curadoria/checkli
 
 Incorporar aprendizados generalizáveis somente quando acrescentarem valor às regras vigentes. Não converter soluções específicas ou preferências estéticas em obrigações universais; preservar a autonomia de implementação e evitar redundâncias.
 
-## 12. Homologação do piloto
+## 12. Vigência documental e maturidade operacional
 
-Avaliar fidelidade pedagógica, qualidade visual, recortabilidade, correção técnica, reprodutibilidade, quantidade de intervenções humanas e retrabalho. Comparar pacotes sucessivos para verificar se refinamentos reduziram ocorrências recorrentes. A aprovação de uma mídia ou pacote não homologa automaticamente todo o contrato. A capacidade permanece experimental até decisão explícita. A homologação pedagógica ou editorial confirma a adequação aos critérios avaliados. Atribuir aprendizagem observada exige evidência específica de avaliação com o público.
+Avaliar fidelidade pedagógica, qualidade visual, recortabilidade, correção técnica, reprodutibilidade, quantidade de intervenções humanas e retrabalho. Comparar pacotes sucessivos para verificar se refinamentos reduziram ocorrências recorrentes. A homologação pedagógica ou editorial de um pacote confirma a adequação aos critérios avaliados. Atribuir aprendizagem observada exige evidência específica de avaliação com o público.
+
+O contrato e o modelo passam a vigorar após homologação documental explícita. Registre a decisão no estado da versão correspondente e mantenha a maturidade operacional descrita separadamente, com as evidências e seus limites.
+
+A produção e a homologação das 69 mídias demonstram a aplicação do processo de produção no capítulo 15, a partir de especificações preparadas pelo responsável. A concepção pedagógica inicial delegada ao agente tem aprovação conceitual e permanece experimental até que sua aplicação em novos contextos seja demonstrada e avaliada pelo responsável humano. A homologação documental, por si só, não comprova essas capacidades.
 
 ## 13. Integração ao AGENTS.md
 
 O `AGENTS.md` contextualiza esta responsabilidade na arquitetura global, estabelece seu acionamento, autonomia e limites. Este contrato detalha a produção dos originais; não duplica nem substitui a governança geral. A autorização explícita de um pacote permite publicar candidatos finais em branch e PR para revisão, mas não autoriza integração à main. Protótipos intermediários permanecem fora do checkout. A correção de defeitos dos próprios candidatos é parte da execução autorizada; mudanças de objetivos, requisitos pedagógicos ou originais homologados exigem deliberação específica.
 
-Na adoção deste contrato, conferir a representação arquitetural do README e sua fonte em `ferramentas/reconciliar_documentacao.py`, conforme a regra vigente de manutenção da arquitetura. Representar a capacidade como experimental até evidência de execução e homologação humana. A atualização documental não autoriza iniciar produção.
+Na adoção deste contrato, conferir a representação arquitetural do README e sua fonte em `ferramentas/reconciliar_documentacao.py`, conforme a regra vigente de manutenção da arquitetura. Representar a maturidade de cada capacidade conforme as evidências e os limites da seção 12. A atualização documental não autoriza iniciar produção.
