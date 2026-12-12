@@ -149,8 +149,11 @@ def wrapped(text: str) -> str:
 def architecture(root: Path) -> str:
     # Dependências dos contratos conhecidos; existência só demonstra presença, nunca homologação.
     stages = {
+        'CP': ('Agente propõe roadmap e especificação', 'curadoria/modelo_especificacao_midia.md'),
+        'HP': ('Homologação humana da proposta pedagógica', 'AGENTS.md'),
+        'AP': ('Autorização humana de produção', 'curadoria/contrato_criacao_midia.md'),
         'P': ('Criação experimental de mídias', 'curadoria/contrato_criacao_midia.md'),
-        'S': ('Especificação pedagógica', '15_Fundamentos_de_C/especificacao_midia.md'),
+        'S': ('Especificação pedagógica homologada', 'curadoria/modelo_especificacao_midia.md'),
         'M': ('Mídias candidatas autoauditadas', 'curadoria/contrato_criacao_midia.md'),
         'D': ('Homologação humana das mídias', 'AGENTS.md'),
         'A': ('Acervo original', 'inventario.csv'),
@@ -171,12 +174,12 @@ def architecture(root: Path) -> str:
     }
     present = {key: value for key, value in stages.items() if (root / value[1]).is_file()}
     lines = ['## Visão geral da arquitetura', '',
-             'As setas contínuas indicam dependências e fluxos de informação ou artefatos. As tracejadas indicam apoio à decisão ou retorno para correção localizada. A reconciliação física é independente da manutenção semântica, que usa o inventário e os originais para catalogação inaugural, atualização incremental e revisão deliberada. A criação experimental recebe uma especificação pedagógica e publica candidatos autoauditados em PR. O inventário pode refletir os candidatos no branch de revisão. A incorporação ao acervo principal depende de homologação e integração humanas. Os estados e as evidências constam nas seções abaixo.', '',
+             'As setas contínuas indicam dependências e fluxos de informação ou artefatos. As tracejadas indicam apoio à decisão ou retorno para correção localizada. A reconciliação física é independente da manutenção semântica, que usa o inventário e os originais para catalogação inaugural, atualização incremental e revisão deliberada. Na concepção solicitada, o agente propõe roadmap e especificação para homologação humana. A criação experimental recebe a especificação homologada e a autorização de produção, e publica candidatos autoauditados em PR. O inventário pode refletir os candidatos no branch de revisão. A incorporação ao acervo principal depende de homologação e integração humanas. Os estados e as evidências constam nas seções abaixo.', '',
              '```mermaid', '%%{init: {"htmlLabels": false, "markdownAutoWrap": false, "flowchart": {"htmlLabels": false, "wrappingWidth": 240}}}%%', 'flowchart TD']
     for key, (title, path) in present.items():
         lines.append(f'    {key}["{wrapped(title)}"]')
     flows = [
-        ('S', 'P'), ('P', 'M'), ('M', 'Q'), ('M', 'D'),
+        ('CP', 'HP'), ('HP', 'S'), ('S', 'P'), ('AP', 'P'), ('P', 'M'), ('M', 'Q'), ('M', 'D'),
         ('A', 'Q'), ('A', 'K'), ('Q', 'K'), ('K', 'B'), ('B', 'C'),
         ('C', 'I'), ('C', 'J'), ('J', 'E'), ('A', 'F'), ('E', 'G'), ('F', 'G'),
         ('G', 'H'), ('G', 'T'), ('U', 'T'), ('H', 'V'), ('T', 'V'), ('V', 'R'),

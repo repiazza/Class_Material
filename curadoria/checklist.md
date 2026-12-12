@@ -709,3 +709,10 @@ Fontes: checkout `725b9f4`; hashes abaixo. Evidência é o original identificado
 ### C14-P-012 — P — PENDENTE
 
 - **Ocorrência A18:** [tetris8.png](../14_Terminal_IO/tetris8.png). A decisão entre visão conceitual e representação do Exercício 8 foi adiada.
+
+## GOV-15-01 — Consolidação da governança após o capítulo 15
+
+- **Evidência:** Oito pacotes homologados nas PRs [#68](https://github.com/repiazza/Class_Material/pull/68), [#69](https://github.com/repiazza/Class_Material/pull/69) e [#71 a #76](https://github.com/repiazza/Class_Material/pulls?q=is%3Apr+is%3Amerged+%22Cap%C3%ADtulo+15%22), com reconciliação de referências na [PR #70](https://github.com/repiazza/Class_Material/pull/70).
+- **Proposta:** Explicitar a concepção delegada, a revisão humana, o planejamento integrado e os cuidados de interpretação e recorte nos documentos vigentes. A matriz de rastreabilidade acompanha a PR de consolidação.
+- **Estado da deliberação:** PENDENTE.
+- **Autorização de execução:** Investigação, alterações documentais propostas e publicação em PR para homologação humana.

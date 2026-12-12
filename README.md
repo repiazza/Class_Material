@@ -5,13 +5,16 @@ Acervo de materiais didáticos de programação e computação, organizado em m�
 <!-- reconciliacao:inicio arquitetura -->
 ## Visão geral da arquitetura
 
-As setas contínuas indicam dependências e fluxos de informação ou artefatos. As tracejadas indicam apoio à decisão ou retorno para correção localizada. A reconciliação física é independente da manutenção semântica, que usa o inventário e os originais para catalogação inaugural, atualização incremental e revisão deliberada. A criação experimental recebe uma especificação pedagógica e publica candidatos autoauditados em PR. O inventário pode refletir os candidatos no branch de revisão. A incorporação ao acervo principal depende de homologação e integração humanas. Os estados e as evidências constam nas seções abaixo.
+As setas contínuas indicam dependências e fluxos de informação ou artefatos. As tracejadas indicam apoio à decisão ou retorno para correção localizada. A reconciliação física é independente da manutenção semântica, que usa o inventário e os originais para catalogação inaugural, atualização incremental e revisão deliberada. Na concepção solicitada, o agente propõe roadmap e especificação para homologação humana. A criação experimental recebe a especificação homologada e a autorização de produção, e publica candidatos autoauditados em PR. O inventário pode refletir os candidatos no branch de revisão. A incorporação ao acervo principal depende de homologação e integração humanas. Os estados e as evidências constam nas seções abaixo.
 
 ```mermaid
 %%{init: {"htmlLabels": false, "markdownAutoWrap": false, "flowchart": {"htmlLabels": false, "wrappingWidth": 240}}}%%
 flowchart TD
+    CP["Agente propõe<br/>roadmap e<br/>especificação"]
+    HP["Homologação humana<br/>da proposta<br/>pedagógica"]
+    AP["Autorização humana<br/>de produção"]
     P["Criação<br/>experimental de<br/>mídias"]
-    S["Especificação<br/>pedagógica"]
+    S["Especificação<br/>pedagógica<br/>homologada"]
     M["Mídias candidatas<br/>autoauditadas"]
     D["Homologação humana<br/>das mídias"]
     A["Acervo original"]
@@ -29,7 +32,10 @@ flowchart TD
     V["Revisão audiovisual<br/>e homologação<br/>humana"]
     R["Retroalimentação de<br/>inconsistências"]
     Q["Reconciliação<br/>física: inventário<br/>e README"]
+    CP --> HP
+    HP --> S
     S --> P
+    AP --> P
     P --> M
     M --> Q
     M --> D
@@ -58,8 +64,11 @@ flowchart TD
     R -.-> K
     R -.-> F
     R -.-> G
+    click CP "https://github.com/repiazza/Class_Material/blob/main/curadoria/modelo_especificacao_midia.md" "Consultar fonte"
+    click HP "https://github.com/repiazza/Class_Material/blob/main/AGENTS.md" "Consultar fonte"
+    click AP "https://github.com/repiazza/Class_Material/blob/main/curadoria/contrato_criacao_midia.md" "Consultar fonte"
     click P "https://github.com/repiazza/Class_Material/blob/main/curadoria/contrato_criacao_midia.md" "Consultar fonte"
-    click S "https://github.com/repiazza/Class_Material/blob/main/15_Fundamentos_de_C/especificacao_midia.md" "Consultar fonte"
+    click S "https://github.com/repiazza/Class_Material/blob/main/curadoria/modelo_especificacao_midia.md" "Consultar fonte"
     click M "https://github.com/repiazza/Class_Material/blob/main/curadoria/contrato_criacao_midia.md" "Consultar fonte"
     click D "https://github.com/repiazza/Class_Material/blob/main/AGENTS.md" "Consultar fonte"
     click A "https://github.com/repiazza/Class_Material/blob/main/inventario.csv" "Consultar fonte"
@@ -86,7 +95,7 @@ A existência de um protocolo não comprova implementação, demonstração ou h
 | Contrato | Versão declarada | Estado declarado na fonte |
 |---|---|---|
 | [Contrato — manutenção incremental dos catálogos semânticos](curadoria/contrato_catalogacao_incremental.md) | Não declarado no cabeçalho; consultar a fonte. | Implementado para candidatos DOCX. O agente publica alterações canônicas em PR no escopo de manutenção definido em AGENTS.md. |
-| [Contrato — criação de mídias didáticas originais](curadoria/contrato_criacao_midia.md) | 0.3 | proposta operacional revisada após os pacotes 01 e 02, sujeita à homologação humana. |
+| [Contrato — criação de mídias didáticas originais](curadoria/contrato_criacao_midia.md) | 0.4 | proposta de consolidação após os oito pacotes do capítulo 15, sujeita à homologação humana. |
 | [Contrato técnico de entrega de vídeo](curadoria/contrato_entrega_video.md) | Não declarado no cabeçalho; consultar a fonte. | proposta sujeita à homologação humana. |
 | [Protocolo de catalogação semântica autônoma](curadoria/protocolo_catalogacao_semantica.md) | `0.2.0` | Operação permanente no escopo autorizado por AGENTS.md, com entrega para revisão humana. |
 | [Protocolo de consolidação editorial](curadoria/protocolo_consolidacao_editorial.md) | `0.1.1` — distinção entre aceitação documental e homologação editorial | PROPOSTO — sujeito à revisão e homologação humana |
@@ -182,6 +191,8 @@ Diretórios de capítulos são descobertos na raiz. A identificação abaixo usa
 | [14_Terminal_IO](14_Terminal_IO/) | Terminal I/O | 99 | [14_Catalogo_Semantico.docx](14_Terminal_IO/14_Catalogo_Semantico.docx) |
 | [15_Fundamentos_de_C](15_Fundamentos_de_C/) | Fundamentos de C | 71 | Sem catálogo canônico |
 <!-- reconciliacao:fim organizacao -->
+
+O capítulo 15, **Fundamentos de C**, reúne 69 mídias homologadas em oito pacotes. O [roadmap](15_Fundamentos_de_C/roadmap.md) apresenta a progressão, e a [especificação](15_Fundamentos_de_C/especificacao_midia.md) registra as 69 fichas. A [PR #76](https://github.com/repiazza/Class_Material/pull/76) encerra a entrega das mídias previstas.
 
 <!-- reconciliacao:inicio inventario -->
 ## Localização dos materiais
