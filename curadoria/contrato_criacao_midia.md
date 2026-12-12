@@ -1,13 +1,13 @@
 # Contrato — criação de mídias didáticas originais
 
 **Destino:** `curadoria/contrato_criacao_midia.md`  
-**Versão:** 0.3  
-**Estado:** proposta operacional revisada após os pacotes 01 e 02, sujeita à homologação humana.  
+**Versão:** 0.4\
+**Estado:** proposta de consolidação após os oito pacotes do capítulo 15, sujeita à homologação humana.\
 **Escopo:** produção de originais didáticos PNG e GIF orientada por especificações, em pacotes delimitados.
 
 ## 1. Finalidade
 
-Separar a concepção pedagógica da execução gráfica. O responsável pelo acervo define a progressão, os objetivos e as demonstrações indispensáveis; o agente produtor interpreta a especificação, implementa, verifica e publica um pacote em PR para homologação humana.
+Separar a elaboração da proposta pedagógica, sua homologação e a produção dos originais. Na concepção autorizada, o agente propõe progressão, objetivos e demonstrações dentro do escopo curricular definido pelo responsável, seguindo o modelo de especificação. O responsável delibera sobre a proposta. A produção autorizada usa a especificação homologada para implementar, verificar e publicar candidatos em PR.
 
 Este contrato é reutilizável, não uma fonte de conteúdo curricular, um catálogo semântico ou uma autorização permanente para gerar materiais. Sua existência não autoriza execução. O piloto destina-se a novos materiais; não implica migração ou revisão retroativa do acervo.
 
@@ -26,7 +26,7 @@ Este contrato é reutilizável, não uma fonte de conteúdo curricular, um catá
 
 Consultar `curadoria/checklist.md` para decisões e ocorrências pertinentes. Avaliações históricas não sobrepõem contratos vigentes. Usar `curadoria/protocolo_mapeamento_espacial.md` como referência de integridade das regiões recortáveis e `curadoria/protocolo_retroalimentacao.md` para encaminhamento de divergências. Não executar mapeamento espacial, roteirização ou produção audiovisual como consequência automática desta atividade.
 
-Conflitos relevantes entre fontes devem ser explicitados e encaminhados para deliberação; não escolher silenciosamente uma interpretação. Decisões gráficas ordinárias que não alterem o significado são delegadas ao produtor.
+Conflitos relevantes entre fontes devem ser explicitados e encaminhados para deliberação; não escolher silenciosamente uma interpretação. São delegadas ao produtor as escolhas de composição, exemplos complementares e estados intermediários compatíveis com os requisitos homologados.
 
 ## 3. Entrada e autorização
 
@@ -73,7 +73,7 @@ Preservar a identidade sem cristalizar a composição: escolher a organização 
 
 Organizar unidades visuais completas: código, terminal, representação de memória, pilha, tabela, comparação ou fluxo. Preferir código à esquerda e execução ou representação à direita quando adequado. Usar comparação lado a lado para transformações. Não impor dois painéis a materiais que se beneficiem de uma composição única.
 
-Manter limites reconhecíveis, títulos e legendas associados à região correta, margens internas suficientes e separação entre painéis. Evitar textos, setas ou relações essenciais atravessando limites de recorte sem necessidade. Quando a relação entre painéis for indispensável, preservar também a composição integral. Não sacrificar conteúdo para obter recortes estreitos. Testar a leitura integral e recortes representativos, inclusive em composição vertical quando pertinente; não exigir que a visão integral de um material 16:9 seja plenamente legível em 9:16.
+Manter limites reconhecíveis, títulos e legendas associados à região correta, margens internas suficientes e separação entre painéis. Evitar textos, setas ou relações essenciais atravessando limites de recorte sem necessidade. Quando a relação entre painéis for indispensável, preservar também a composição integral. Não sacrificar conteúdo para obter recortes estreitos. Testar a leitura integral e recortes representativos, inclusive em composição vertical quando pertinente. Conferir se recortes ou reenquadramentos preservam relações essenciais, a correspondência temporal entre elementos e as ressalvas que delimitam seu sentido. Quando a relação exigir uma composição conjunta ou a visão integral, registrá-la na entrega para orientar o mapeamento e a montagem. A leitura de uma composição 16:9 em 9:16 pode depender de mais de um recorte.
 
 ### CM-03 — Fidelidade e economia gráfica
 
@@ -111,13 +111,13 @@ Não introduzir recursos C99 ou posteriores em exemplos apresentados como ANSI C
 
 Para exemplos executáveis em C89, compilar com `-std=c89 -Wall -Wextra -pedantic-errors` ou equivalente documentado; executar com entradas controladas e conferir saída, código de retorno e estados pertinentes. Para fragmentos, usar contexto de teste mínimo quando viável, sem apresentar o contexto omitido como parte do slide. Registrar comandos e resultados reais. Não fabricar terminal, mensagens de compilação, endereços, diagnósticos ou resultados alegadamente observados.
 
-Distinguir saída capturada de representação ilustrativa. Modelos de memória, pilha e registradores não são garantias de implementação da linguagem. Não apresentar comportamento indefinido como resultado determinístico; distinguir comportamento não especificado e definido pela implementação quando pertinente. Não executar exemplos perigosos ou indefinidos para produzir suposta prova de semântica.
+Distinguir as garantias do domínio, os resultados observados no ambiente de teste e os modelos ou simplificações usados para explicá-los. Modelos de memória, pilha e registradores não são garantias de implementação da linguagem. Não apresentar comportamento indefinido como resultado determinístico; distinguir comportamento não especificado e definido pela implementação quando pertinente. Não executar exemplos perigosos ou indefinidos para produzir suposta prova de semântica.
 
 ### CM-08 — Continuidade pedagógica
 
 Preservar a ordem do roadmap e os pré-requisitos. Cada mídia deve ser compreensível individualmente dentro de seu contexto e contribuir para a sequência. Não antecipar conteúdo reservado a etapas posteriores, salvo referência explicitamente autorizada. Conferir terminologia, exemplos e transições entre mídias adjacentes do pacote.
 
-Avaliar também a progressão integral do pacote e sua conexão com os pacotes anteriores homologados: identificar o conhecimento retomado, a contribuição própria de cada mídia e a preparação para o próximo conceito. Reutilizar exemplos quando favorecer a continuidade, sem exigir repetição artificial.
+Planejar a progressão integral do pacote e sua conexão com os pacotes anteriores homologados antes de definir as composições. Identificar o conhecimento retomado, a contribuição própria de cada mídia e a preparação para o próximo conceito. Reutilizar exemplos, objetos ou representações quando isso reduzir a carga de introduzir um novo contexto ou favorecer a comparação.
 
 ## 8. Implementação e reprodutibilidade
 
@@ -152,7 +152,7 @@ Checklist mínimo por mídia:
 
 ### CM-10A — Autoauditoria integrada do pacote
 
-Percorrer as mídias na ordem do roadmap, verificando CM-08 e avaliando criticamente a adequação das composições, o aproveitamento do espaço, a hierarquia visual e as oportunidades de representação previstas em CM-03A. Distinguir defeitos verificáveis de sugestões de evolução qualitativa. Registrar achados relevantes com evidência, sem exigir justificativas artificiais para cada decisão gráfica ordinária.
+Percorrer as mídias na ordem do roadmap, verificando CM-08 e avaliando criticamente a adequação das composições, o aproveitamento do espaço, a hierarquia visual e as oportunidades de representação previstas em CM-03A. Verificar também se um material aparentemente correto favorece uma interpretação equivocada, como atribuir ordem temporal a uma relação estrutural ou confundir o destaque de uma instrução com um efeito já ocorrido. Distinguir defeitos verificáveis de sugestões de evolução qualitativa. Registrar achados relevantes com evidência, sem exigir justificativas artificiais para cada decisão gráfica ordinária.
 
 ## 10. Entrega por pacote e integração Git
 
@@ -198,10 +198,10 @@ Incorporar aprendizados generalizáveis somente quando acrescentarem valor às r
 
 ## 12. Homologação do piloto
 
-Avaliar fidelidade pedagógica, qualidade visual, recortabilidade, correção técnica, reprodutibilidade, quantidade de intervenções humanas e retrabalho. Comparar pacotes sucessivos para verificar se refinamentos reduziram ocorrências recorrentes. A aprovação de uma mídia ou pacote não homologa automaticamente todo o contrato. A versão 0.3 permanece experimental até decisão explícita.
+Avaliar fidelidade pedagógica, qualidade visual, recortabilidade, correção técnica, reprodutibilidade, quantidade de intervenções humanas e retrabalho. Comparar pacotes sucessivos para verificar se refinamentos reduziram ocorrências recorrentes. A aprovação de uma mídia ou pacote não homologa automaticamente todo o contrato. A capacidade permanece experimental até decisão explícita. A homologação pedagógica ou editorial confirma a adequação aos critérios avaliados. Atribuir aprendizagem observada exige evidência específica de avaliação com o público.
 
 ## 13. Integração ao AGENTS.md
 
-O `AGENTS.md` contextualiza esta responsabilidade na arquitetura global, estabelece seu acionamento, autonomia e limites. Este contrato detalha a execução; não duplica nem substitui a governança geral. A autorização explícita de um pacote permite publicar candidatos finais em branch e PR para revisão, mas não autoriza integração à main. Protótipos intermediários permanecem fora do checkout. A correção de defeitos dos próprios candidatos é parte da execução autorizada; mudanças de objetivos, requisitos pedagógicos ou originais homologados exigem deliberação específica.
+O `AGENTS.md` contextualiza esta responsabilidade na arquitetura global, estabelece seu acionamento, autonomia e limites. Este contrato detalha a produção dos originais; não duplica nem substitui a governança geral. A autorização explícita de um pacote permite publicar candidatos finais em branch e PR para revisão, mas não autoriza integração à main. Protótipos intermediários permanecem fora do checkout. A correção de defeitos dos próprios candidatos é parte da execução autorizada; mudanças de objetivos, requisitos pedagógicos ou originais homologados exigem deliberação específica.
 
 Na adoção deste contrato, conferir a representação arquitetural do README e sua fonte em `ferramentas/reconciliar_documentacao.py`, conforme a regra vigente de manutenção da arquitetura. Representar a capacidade como experimental até evidência de execução e homologação humana. A atualização documental não autoriza iniciar produção.

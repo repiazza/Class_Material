@@ -1,8 +1,8 @@
 # Modelo de especificação pedagógica de mídias
 
 **Destino:** `curadoria/modelo_especificacao_midia.md`  
-**Versão:** 0.2  
-**Estado:** proposta revisada após os pacotes 01 e 02, sujeita à homologação humana.  
+**Versão:** 0.3\
+**Estado:** proposta de consolidação após os oito pacotes do capítulo 15, sujeita à homologação humana.\
 **Referências:** `AGENTS.md`, `curadoria/contrato_criacao_midia.md`.
 
 ## 1. Finalidade
@@ -25,17 +25,17 @@ Especificar não apenas as informações que devem aparecer, mas também o que a
 | `roadmap.md` do capítulo | Progressão, IDs, formatos, recortes e marcos de exercícios. |
 | `especificacao_midia.md` do capítulo | Conteúdo e demonstração de cada mídia. |
 
-O responsável pedagógico elabora e aprova roadmap e especificação. O produtor executa somente os IDs autorizados. Referências visuais orientam apresentação, não fornecem conteúdo curricular adicional. Conflitos relevantes devem ser encaminhados para deliberação; não corrigir silenciosamente uma fonte por meio de outra.
+Quando solicitado, o agente elabora propostas de roadmap e especificação dentro do escopo curricular definido pelo responsável. A homologação pedagógica é decisão humana. O produtor executa somente os IDs autorizados. Referências visuais orientam apresentação, não fornecem conteúdo curricular adicional. Conflitos relevantes devem ser encaminhados para deliberação; não corrigir silenciosamente uma fonte por meio de outra.
 
 Não repetir integralmente regras do contrato nas fichas. Declarar somente particularidades, restrições adicionais e exceções explicitamente autorizadas. O modelo não impõe retroalimentação dos capítulos existentes.
 
 ## 3. Processo de elaboração
 
 1. Identificar capítulo, objetivos, público, pré-requisitos e limites curriculares.
-2. Conferir roadmap, inventário, materiais relacionados, vocabulário e catálogo, quando disponível. Distinguir cobertura comprovada de inferência; ausência de catálogo não impede especificação inaugural.
+2. Conferir inventário, materiais relacionados e vocabulário. Consultar roadmap e catálogo quando disponíveis. Distinguir cobertura comprovada de inferência; ausência de catálogo não impede especificação inaugural.
 3. Dividir a progressão em pacotes pedagogicamente coerentes. Preservar IDs e recortes homologados; não renumerar por conveniência.
 4. Especificar cada mídia como unidade didática com objetivo observável. Definir o exemplo, as relações e os estados necessários antes de decidir a apresentação.
-5. Verificar continuidade entre fichas, ausência de antecipação indevida e coerência de código, valores e resultados. Considerar a contribuição de cada mídia para o pacote e a conexão com os conhecimentos já apresentados nos pacotes anteriores.
+5. Verificar continuidade entre fichas, ausência de antecipação indevida e coerência de código, valores e resultados. Considerar a contribuição de cada mídia para o pacote e a conexão com os conhecimentos já apresentados nos pacotes anteriores. Quando a comparação depender de uma mídia próxima, registrar essa relação nos pré-requisitos ou na composição da ficha.
 6. Submeter o documento à revisão pedagógica. Identificar lacunas impeditivas e decisões ainda pendentes. A aprovação documental não equivale à aprovação das mídias nem autoriza produção por si só.
 
 Na concepção, considerar quais relações, mecanismos ou transformações se beneficiam de representação gráfica e quais informações exigem texto. Quando pertinente, prever uma oportunidade para o aluno antecipar um resultado e confrontá-lo com a demonstração. Não impor essas estratégias quando não contribuírem para o objetivo.
@@ -105,8 +105,8 @@ Os exercícios podem constar como marcos, sem enunciado ou gabarito. A tabela de
 Entradas, resultados esperados e natureza da evidência, quando pertinentes.]
 
 **Composição visual**
-[Organização pretendida, regiões independentes, relações entre regiões e
-referências específicas, quando necessárias.]
+[Organização pretendida, regiões independentes, relações entre regiões,
+ressalvas que devem acompanhar a região e referências específicas, quando necessárias.]
 
 **Intenção visual e semântica gráfica**
 [O que a representação deve tornar perceptível; significado dos recursos
@@ -267,4 +267,4 @@ Aplicar os refinamentos às novas fichas. Para fichas vigentes, aproveitar as es
 
 A especificação homologada é entrada do contrato, não autorização permanente. Uma solicitação de produção deve identificar capítulo, caminho da especificação vigente e IDs autorizados. O produtor segue `AGENTS.md` e `curadoria/contrato_criacao_midia.md`, entrega candidatos finais em PR e aguarda homologação humana. Não é necessário apresentar cada mídia no chat; a PR deve permitir inspeção dos arquivos reais.
 
-Este modelo não altera `AGENTS.md` nem o workflow do README por si só. Na adoção da arquitetura, conferir as referências ao nome definitivo `contrato_criacao_midia.md`, inclusive na proposta de integração contida no contrato, e aplicar a manutenção arquitetural prevista em `AGENTS.md` quando autorizada. A versão 0.2 permanece experimental até decisão explícita de homologação.
+Este modelo não altera `AGENTS.md` nem o workflow do README por si só. Na adoção da arquitetura, conferir as referências ao nome definitivo `contrato_criacao_midia.md`, inclusive na proposta de integração contida no contrato, e aplicar a manutenção arquitetural prevista em `AGENTS.md` quando autorizada. O modelo revisado permanece sujeito à homologação humana.
